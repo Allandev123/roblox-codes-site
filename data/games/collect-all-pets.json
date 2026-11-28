@@ -25,7 +25,7 @@
       "reward": "2x Gold boost",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:46.310Z",
-      "lastSeen": "2026-11-28T11:50:16.054Z",
+      "lastSeen": "2026-11-28T19:57:15.686Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:57.797Z"
@@ -33,16 +33,16 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 3122,
-    "visits": 212280706,
-    "favorites": 331988,
+    "playing": 3212,
+    "visits": 212297509,
+    "favorites": 331996,
     "updated": "2026-11-25T17:01:25.691Z",
     "created": "2022-02-20T17:07:04.26Z",
     "maxPlayers": 12,
-    "upVotes": 127003,
+    "upVotes": 127007,
     "downVotes": 9965
   },
   "added": "2026-09-29T16:13:46.310Z",
-  "lastChecked": "2026-11-28T11:50:16.054Z",
+  "lastChecked": "2026-11-28T19:57:15.686Z",
   "lastChanged": "2026-10-13T01:59:57.797Z"
 }
