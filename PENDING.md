@@ -9,11 +9,11 @@ node scripts/review.mjs
 | Game | Code | Reward | First seen | Description line |
 |---|---|---|---|---|
 | 2 Player Raid Tycoon | `TY14000` |  | 2026-11-02 10:56 UTC | USE CODE 'TY14000' IN THE SHOP!!! |
-| Anime Fighting Simulator (draft) | `SSJGOD` | FREE rewards | 2026-11-08 05:55 UTC | Use Code "SSJGOD" for FREE rewards! |
+| Anime Fighting Simulator (draft) | `NewEra` | FREE rewards | 2026-11-29 02:01 UTC | Use Code "NewEra" and "FruitAwakening" for FREE rewards! |
+| Anime Fighting Simulator (draft) | `FruitAwakening` | FREE rewards | 2026-11-29 02:01 UTC | Use Code "NewEra" and "FruitAwakening" for FREE rewards! |
 | Bubble Gum Simulator (draft) | `winter` | 8 Hours of 2x Luck & Hatch Speed | 2026-11-07 00:53 UTC | Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed! |
 | Bubble Gum Simulator (draft) | `yeti` | 8 Hours of 2x Luck & Hatch Speed | 2026-11-07 00:53 UTC | Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed! |
-| Dream Car Collection | `LASTSPIN` |  | 2026-11-23 21:29 UTC | CODES: "LASTSPIN" + "FINALHALLOWEEN" |
-| Dream Car Collection | `FINALHALLOWEEN` |  | 2026-11-23 21:29 UTC | CODES: "LASTSPIN" + "FINALHALLOWEEN" |
+| Dream Car Collection | `100XHATCH` |  | 2026-11-29 02:01 UTC | CODES: "100XHATCH" |
 | Dudes Battlegrounds | `UPD76` |  | 2026-11-27 01:41 UTC | CODES: UPD76 / 2MFAVS / 190KLIKES / 2MGROUP |
 | Midnight Chasers: Highway Racing (draft) | `ThanksFor1M` |  | 2026-11-07 17:43 UTC | Current Code: "ThanksFor1M" |
 | +1 Hacker Evolve | `600LIKES` | FREE rewards | 2026-11-08 19:38 UTC | Use code "600LIKES" for FREE rewards! |
