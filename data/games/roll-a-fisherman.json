@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-23T21:29:10.890Z",
-      "lastSeen": "2026-11-29T02:01:33.166Z",
+      "lastSeen": "2026-11-29T11:50:08.458Z",
       "source": "description",
       "approved": false,
       "context": "NEW CODE: AHOY"
@@ -98,17 +98,17 @@
     }
   ],
   "stats": {
-    "playing": 93,
-    "visits": 16800147,
-    "favorites": 449059,
-    "updated": "2026-11-23T06:53:13.899Z",
+    "playing": 103,
+    "visits": 16802586,
+    "favorites": 449016,
+    "updated": "2026-11-29T06:21:52.775Z",
     "created": "2026-08-05T14:47:20.106Z",
     "maxPlayers": 6,
-    "upVotes": 103685,
+    "upVotes": 103687,
     "downVotes": 1935
   },
   "added": "2026-09-29T16:13:32.278Z",
-  "lastChecked": "2026-11-29T02:01:33.166Z",
+  "lastChecked": "2026-11-29T11:50:08.458Z",
   "lastChanged": "2026-11-23T21:29:10.890Z",
   "faq": [
     {
