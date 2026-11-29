@@ -1,7 +1,7 @@
 {
   "slug": "rivals",
   "name": "Rivals",
-  "robloxName": "[🎉] RIVALS",
+  "robloxName": "RIVALS",
   "placeId": 17625359962,
   "universeId": 6035872082,
   "gameUrl": "https://www.roblox.com/games/17625359962/RIVALS",
@@ -259,17 +259,17 @@
     }
   ],
   "stats": {
-    "playing": 191831,
-    "visits": 19544544338,
-    "favorites": 98612689,
-    "updated": "2026-11-28T02:02:22.883Z",
+    "playing": 150262,
+    "visits": 19552040678,
+    "favorites": 98649999,
+    "updated": "2026-11-29T19:41:54.579Z",
     "created": "2024-05-26T16:47:48.617Z",
     "maxPlayers": 40,
-    "upVotes": 11072831,
-    "downVotes": 759222
+    "upVotes": 11075359,
+    "downVotes": 759569
   },
   "added": "2026-09-29T17:09:03.441Z",
-  "lastChecked": "2026-11-29T11:50:08.458Z",
+  "lastChecked": "2026-11-29T20:26:51.745Z",
   "lastChanged": "2026-09-29T19:32:36.997Z",
   "faq": [
     {

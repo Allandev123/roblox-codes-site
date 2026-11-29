@@ -21,16 +21,16 @@
   "codes": [],
   "expired": [],
   "stats": {
-    "playing": 24557,
-    "visits": 11875599983,
-    "favorites": 4673569,
+    "playing": 30625,
+    "visits": 11876536627,
+    "favorites": 4673900,
     "updated": "2026-11-28T02:19:27.719Z",
     "created": "2021-05-27T15:14:38.887Z",
     "maxPlayers": 40,
-    "upVotes": 2500403,
-    "downVotes": 537321
+    "upVotes": 2500605,
+    "downVotes": 537338
   },
   "added": "2026-09-29T17:09:01.875Z",
-  "lastChecked": "2026-11-29T11:50:08.458Z",
+  "lastChecked": "2026-11-29T20:26:51.745Z",
   "lastChanged": "2026-09-29T17:09:01.875Z"
 }

@@ -1,7 +1,7 @@
 {
   "slug": "dream-car-collection",
   "name": "Dream Car Collection",
-  "robloxName": "[1 DAY⌛] 💭Dream Car Collection",
+  "robloxName": "[🍀X5][UPD 8] 💭Dream Car Collection",
   "placeId": 76841016201110,
   "universeId": 10667357873,
   "gameUrl": "https://www.roblox.com/games/76841016201110/Dream-Car-Collection",
@@ -25,35 +25,45 @@
       "reward": "3 Crate Luck Potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:28.540Z",
-      "lastSeen": "2026-11-29T11:50:08.458Z",
+      "lastSeen": "2026-11-29T20:26:51.745Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
     },
     {
-      "code": "100XHATCH",
+      "code": "UPDATE8SPIN",
       "reward": null,
       "status": "active",
-      "firstSeen": "2026-11-29T02:01:33.166Z",
-      "lastSeen": "2026-11-29T11:50:08.458Z",
+      "firstSeen": "2026-11-29T20:26:51.745Z",
+      "lastSeen": "2026-11-29T20:26:51.745Z",
       "source": "description",
       "approved": false,
-      "context": "CODES: \"100XHATCH\""
+      "context": "CODES: \"UPDATE8SPIN\" + \"HOLYGEMS\""
+    },
+    {
+      "code": "HOLYGEMS",
+      "reward": null,
+      "status": "active",
+      "firstSeen": "2026-11-29T20:26:51.745Z",
+      "lastSeen": "2026-11-29T20:26:51.745Z",
+      "source": "description",
+      "approved": false,
+      "context": "CODES: \"UPDATE8SPIN\" + \"HOLYGEMS\""
     }
   ],
   "expired": [],
   "stats": {
-    "playing": 5855,
-    "visits": 39321153,
-    "favorites": 472034,
-    "updated": "2026-11-29T11:47:11.895Z",
+    "playing": 7285,
+    "visits": 39631670,
+    "favorites": 474361,
+    "updated": "2026-11-29T16:58:58.413Z",
     "created": "2026-08-09T20:58:41.401Z",
     "maxPlayers": 6,
-    "upVotes": 63904,
-    "downVotes": 3993
+    "upVotes": 64281,
+    "downVotes": 4017
   },
   "added": "2026-09-29T16:13:28.540Z",
-  "lastChecked": "2026-11-29T11:50:08.458Z",
+  "lastChecked": "2026-11-29T20:26:51.745Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
