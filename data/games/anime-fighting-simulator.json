@@ -25,7 +25,7 @@
       "reward": "FREE rewards",
       "status": "active",
       "firstSeen": "2026-11-29T02:01:33.166Z",
-      "lastSeen": "2026-11-29T20:26:51.745Z",
+      "lastSeen": "2026-11-30T02:41:24.797Z",
       "source": "description",
       "approved": false,
       "context": "Use Code \"NewEra\" and \"FruitAwakening\" for FREE rewards!"
@@ -35,7 +35,7 @@
       "reward": "FREE rewards",
       "status": "active",
       "firstSeen": "2026-11-29T02:01:33.166Z",
-      "lastSeen": "2026-11-29T20:26:51.745Z",
+      "lastSeen": "2026-11-30T02:41:24.797Z",
       "source": "description",
       "approved": false,
       "context": "Use Code \"NewEra\" and \"FruitAwakening\" for FREE rewards!"
@@ -60,17 +60,17 @@
     }
   ],
   "stats": {
-    "playing": 2599,
-    "visits": 59891496,
-    "favorites": 536625,
+    "playing": 2319,
+    "visits": 59904808,
+    "favorites": 536687,
     "updated": "2026-11-28T21:08:21.765Z",
     "created": "2026-06-13T17:13:16.808Z",
     "maxPlayers": 24,
-    "upVotes": 185843,
-    "downVotes": 3354
+    "upVotes": 185875,
+    "downVotes": 3355
   },
   "added": "2026-09-29T16:13:30.684Z",
-  "lastChecked": "2026-11-29T20:26:51.745Z",
+  "lastChecked": "2026-11-30T02:41:24.797Z",
   "lastChanged": "2026-11-08T05:55:42.687Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

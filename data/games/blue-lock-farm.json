@@ -25,7 +25,7 @@
       "reward": "Grade Tokens and potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:18.667Z",
-      "lastSeen": "2026-11-29T20:26:51.745Z",
+      "lastSeen": "2026-11-30T02:41:24.797Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 5252,
-    "visits": 45849232,
-    "favorites": 679371,
+    "playing": 4184,
+    "visits": 45956294,
+    "favorites": 680446,
     "updated": "2026-11-28T18:00:55.448Z",
     "created": "2026-08-14T03:23:16.584Z",
     "maxPlayers": 8,
-    "upVotes": 66849,
-    "downVotes": 1324
+    "upVotes": 66962,
+    "downVotes": 1327
   },
   "added": "2026-09-29T16:13:18.667Z",
-  "lastChecked": "2026-11-29T20:26:51.745Z",
+  "lastChecked": "2026-11-30T02:41:24.797Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {
