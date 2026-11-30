@@ -25,7 +25,7 @@
       "reward": "900 Cash",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:25.213Z",
-      "lastSeen": "2026-11-30T02:41:24.797Z",
+      "lastSeen": "2026-11-30T13:27:43.402Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 355,
-    "visits": 34833955,
+    "playing": 438,
+    "visits": 34849961,
     "favorites": 19862,
-    "updated": "2026-11-30T02:38:07.742Z",
+    "updated": "2026-11-30T12:05:32.614Z",
     "created": "2026-07-19T09:49:58.806Z",
     "maxPlayers": 20,
-    "upVotes": 13292,
-    "downVotes": 4486
+    "upVotes": 13293,
+    "downVotes": 4488
   },
   "added": "2026-09-29T16:13:25.213Z",
-  "lastChecked": "2026-11-30T02:41:24.797Z",
+  "lastChecked": "2026-11-30T13:27:43.402Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

@@ -25,7 +25,7 @@
       "reward": "3 spins",
       "status": "active",
       "firstSeen": "2026-11-29T20:26:51.745Z",
-      "lastSeen": "2026-11-30T02:41:24.797Z",
+      "lastSeen": "2026-11-30T13:27:43.402Z",
       "source": "description",
       "approved": false,
       "context": "NEW CODE: SETSAIL for 3 spins!"
@@ -98,17 +98,17 @@
     }
   ],
   "stats": {
-    "playing": 101,
-    "visits": 16807381,
-    "favorites": 448965,
+    "playing": 88,
+    "visits": 16809887,
+    "favorites": 448941,
     "updated": "2026-11-29T20:04:06.45Z",
     "created": "2026-08-05T14:47:20.106Z",
     "maxPlayers": 6,
-    "upVotes": 103692,
+    "upVotes": 103695,
     "downVotes": 1935
   },
   "added": "2026-09-29T16:13:32.278Z",
-  "lastChecked": "2026-11-30T02:41:24.797Z",
+  "lastChecked": "2026-11-30T13:27:43.402Z",
   "lastChanged": "2026-11-23T21:29:10.890Z",
   "faq": [
     {
