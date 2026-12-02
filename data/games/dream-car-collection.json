@@ -25,7 +25,7 @@
       "reward": "3 Crate Luck Potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:28.540Z",
-      "lastSeen": "2026-12-01T05:45:15.038Z",
+      "lastSeen": "2026-12-02T02:11:16.751Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-29T20:26:51.745Z",
-      "lastSeen": "2026-12-01T05:45:15.038Z",
+      "lastSeen": "2026-12-02T02:11:16.751Z",
       "source": "description",
       "approved": false,
       "context": "CODES: \"UPDATE8SPIN\" + \"HOLYGEMS\""
@@ -45,7 +45,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-29T20:26:51.745Z",
-      "lastSeen": "2026-12-01T05:45:15.038Z",
+      "lastSeen": "2026-12-02T02:11:16.751Z",
       "source": "description",
       "approved": false,
       "context": "CODES: \"UPDATE8SPIN\" + \"HOLYGEMS\""
@@ -53,17 +53,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 2416,
-    "visits": 40216571,
-    "favorites": 478883,
+    "playing": 2250,
+    "visits": 40468450,
+    "favorites": 480430,
     "updated": "2026-11-30T18:34:50.758Z",
     "created": "2026-08-09T20:58:41.401Z",
     "maxPlayers": 6,
-    "upVotes": 64878,
-    "downVotes": 4052
+    "upVotes": 65112,
+    "downVotes": 4066
   },
   "added": "2026-09-29T16:13:28.540Z",
-  "lastChecked": "2026-12-01T05:45:15.038Z",
+  "lastChecked": "2026-12-02T02:11:16.751Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
