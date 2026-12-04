@@ -1,7 +1,7 @@
 {
   "slug": "evade",
   "name": "Evade",
-  "robloxName": "[💰] Evade",
+  "robloxName": "Evade",
   "placeId": 9872472334,
   "universeId": 3647333358,
   "gameUrl": "https://www.roblox.com/games/9872472334/Evade",
@@ -105,17 +105,17 @@
     }
   ],
   "stats": {
-    "playing": 25232,
-    "visits": 9561093112,
-    "favorites": 9206642,
-    "updated": "2026-11-27T20:16:42.182Z",
+    "playing": 33822,
+    "visits": 9565786861,
+    "favorites": 9225772,
+    "updated": "2026-12-03T09:10:35.745Z",
     "created": "2022-06-10T19:20:37.097Z",
     "maxPlayers": 15,
-    "upVotes": 3327961,
-    "downVotes": 216080
+    "upVotes": 3329547,
+    "downVotes": 216140
   },
   "added": "2026-09-29T17:52:20.533Z",
-  "lastChecked": "2026-12-03T02:04:33.910Z",
+  "lastChecked": "2026-12-04T04:09:37.146Z",
   "lastChanged": "2026-09-29T17:51:58.319Z",
   "faq": [
     {

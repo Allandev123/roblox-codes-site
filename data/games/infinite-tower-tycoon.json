@@ -25,7 +25,7 @@
       "reward": "Exclusive reward (Roblox Premium/Plus only)",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:06.390Z",
-      "lastSeen": "2026-12-03T02:04:33.910Z",
+      "lastSeen": "2026-12-04T04:09:37.146Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:58.123Z"
@@ -33,16 +33,16 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 807,
-    "visits": 146412102,
-    "favorites": 136979,
+    "playing": 1028,
+    "visits": 146539228,
+    "favorites": 137194,
     "updated": "2026-12-01T09:36:01.875Z",
     "created": "2022-07-18T18:56:43.257Z",
     "maxPlayers": 6,
-    "upVotes": 47715,
-    "downVotes": 4249
+    "upVotes": 47753,
+    "downVotes": 4250
   },
   "added": "2026-09-29T16:14:06.390Z",
-  "lastChecked": "2026-12-03T02:04:33.910Z",
+  "lastChecked": "2026-12-04T04:09:37.146Z",
   "lastChanged": "2026-10-13T01:59:58.123Z"
 }

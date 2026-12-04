@@ -1,7 +1,7 @@
 {
   "slug": "case-simulator-rng",
   "name": "Case Simulator RNG",
-  "robloxName": "[❄️] Case Simulator RNG",
+  "robloxName": "Case Simulator RNG [❄️XMAS]",
   "placeId": 125906853713277,
   "universeId": 8829204428,
   "gameUrl": "https://www.roblox.com/games/125906853713277/Case-Simulator-RNG",
@@ -25,7 +25,7 @@
       "reward": "Trait rolls",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:56.369Z",
-      "lastSeen": "2026-12-03T02:04:33.910Z",
+      "lastSeen": "2026-12-04T04:09:37.146Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 1132,
-    "visits": 16556931,
-    "favorites": 207547,
-    "updated": "2026-12-02T23:17:20.576Z",
+    "playing": 944,
+    "visits": 16642579,
+    "favorites": 207615,
+    "updated": "2026-12-04T03:05:30.568Z",
     "created": "2025-09-29T04:42:35.12Z",
     "maxPlayers": 20,
-    "upVotes": 131516,
-    "downVotes": 4527
+    "upVotes": 131560,
+    "downVotes": 4533
   },
   "added": "2026-09-29T16:13:56.369Z",
-  "lastChecked": "2026-12-03T02:04:33.910Z",
+  "lastChecked": "2026-12-04T04:09:37.146Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

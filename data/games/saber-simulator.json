@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-27T21:11:01.597Z",
-      "lastSeen": "2026-12-03T02:04:33.910Z",
+      "lastSeen": "2026-12-04T04:09:37.146Z",
       "source": "description",
       "approved": false,
       "context": "New code \"BLACKFRIDAY26\""
@@ -58,17 +58,17 @@
     }
   ],
   "stats": {
-    "playing": 1387,
-    "visits": 649042332,
-    "favorites": 2038608,
+    "playing": 1453,
+    "visits": 649101844,
+    "favorites": 2038637,
     "updated": "2026-11-27T18:34:11.916Z",
     "created": "2019-09-07T00:35:42.387Z",
     "maxPlayers": 20,
-    "upVotes": 571098,
+    "upVotes": 571105,
     "downVotes": 90816
   },
   "added": "2026-09-29T16:14:11.984Z",
-  "lastChecked": "2026-12-03T02:04:33.910Z",
+  "lastChecked": "2026-12-04T04:09:37.146Z",
   "lastChanged": "2026-10-24T04:31:09.217Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
