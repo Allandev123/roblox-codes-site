@@ -64,17 +64,17 @@
     }
   ],
   "stats": {
-    "playing": 42,
-    "visits": 7747875,
-    "favorites": 58151,
+    "playing": 60,
+    "visits": 7750067,
+    "favorites": 58144,
     "updated": "2026-11-26T11:20:26.413Z",
     "created": "2026-10-02T04:14:47.248Z",
     "maxPlayers": 6,
-    "upVotes": 38241,
-    "downVotes": 1745
+    "upVotes": 38246,
+    "downVotes": 1747
   },
   "added": "2026-10-05T21:37:57.228Z",
-  "lastChecked": "2026-12-04T04:09:37.146Z",
+  "lastChecked": "2026-12-04T14:44:09.398Z",
   "lastChanged": "2026-10-05T21:35:00.000Z",
   "requirement": "You have to like the game and join the Project Mirvy group on Roblox before a code works.",
   "codeChannels": "The Codes box shows the latest code under \"Latest code\", and the game asks you to join the Project Mirvy group for new ones",
