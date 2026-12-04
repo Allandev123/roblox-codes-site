@@ -1,7 +1,7 @@
 {
   "slug": "saber-simulator",
   "name": "Saber Simulator",
-  "robloxName": "[🏷️SALE] Saber Simulator",
+  "robloxName": "[🎄] Saber Simulator",
   "placeId": 3823781113,
   "universeId": 1312971993,
   "gameUrl": "https://www.roblox.com/games/3823781113/Saber-Simulator",
@@ -21,14 +21,14 @@
   "notes": "Saber Simulator is an HD Games title built on a simple loop: swing your saber to build Strength, sell that Strength for Coins, and spend the Coins on stronger sabers and upgrades from the shop. Strength also decides how hard you hit when fighting other players, and leaderboards rank the strongest. Crowns are a second currency tied to pets and progression, and updates keep adding classes, sabers and eggs.\n\nCodes mostly give Shiny, Rainbow and Void Charms, which go into powering up pets, along with Crowns and sometimes Coins. HD Games announces codes in its changelogs, Discord, X account and Roblox group, often with seasonal updates like the fall code in the current description.",
   "codes": [
     {
-      "code": "BLACKFRIDAY26",
+      "code": "HOLIDAY26",
       "reward": null,
       "status": "active",
-      "firstSeen": "2026-11-27T21:11:01.597Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "firstSeen": "2026-12-04T22:28:17.322Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": false,
-      "context": "New code \"BLACKFRIDAY26\""
+      "context": "New code \"HOLIDAY26\""
     }
   ],
   "expired": [
@@ -58,17 +58,17 @@
     }
   ],
   "stats": {
-    "playing": 1533,
-    "visits": 649125683,
-    "favorites": 2038664,
-    "updated": "2026-11-27T18:34:11.916Z",
+    "playing": 2026,
+    "visits": 649150040,
+    "favorites": 2038672,
+    "updated": "2026-12-04T18:31:10.728Z",
     "created": "2019-09-07T00:35:42.387Z",
     "maxPlayers": 20,
-    "upVotes": 571110,
-    "downVotes": 90815
+    "upVotes": 571111,
+    "downVotes": 90817
   },
   "added": "2026-09-29T16:14:11.984Z",
-  "lastChecked": "2026-12-04T14:44:09.398Z",
+  "lastChecked": "2026-12-04T22:28:17.322Z",
   "lastChanged": "2026-10-24T04:31:09.217Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

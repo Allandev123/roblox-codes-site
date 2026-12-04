@@ -1,7 +1,7 @@
 {
   "slug": "beatball",
   "name": "Beatball",
-  "robloxName": "[⚽] Beatball",
+  "robloxName": "[🎄] Beatball",
   "placeId": 105452889569708,
   "universeId": 10370802481,
   "gameUrl": "https://www.roblox.com/games/105452889569708/Beatball",
@@ -25,7 +25,7 @@
       "reward": "Melodia de Verão goal sound",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:00.591Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "Comic cosmetic",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:00.591Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -43,17 +43,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 979,
-    "visits": 125099451,
-    "favorites": 384674,
-    "updated": "2026-12-04T08:51:35.117Z",
+    "playing": 2679,
+    "visits": 125179928,
+    "favorites": 384793,
+    "updated": "2026-12-04T16:38:30.401Z",
     "created": "2026-06-21T16:53:57.412Z",
     "maxPlayers": 8,
-    "upVotes": 30802,
-    "downVotes": 10636
+    "upVotes": 30829,
+    "downVotes": 10646
   },
   "added": "2026-09-29T16:14:00.591Z",
-  "lastChecked": "2026-12-04T14:44:09.398Z",
+  "lastChecked": "2026-12-04T22:28:17.322Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

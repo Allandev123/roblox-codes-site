@@ -19,4 +19,4 @@ node scripts/review.mjs
 | +1 Hacker Evolve | `600LIKES` | FREE rewards | 2026-11-08 19:38 UTC | Use code "600LIKES" for FREE rewards! |
 | +1 Loot To Forge | `1BVISITS` |  | 2026-11-06 10:47 UTC | NEW CODE:PET\1BVISITS |
 | Roll a Fisherman (draft) | `SETSAIL` | 3 spins | 2026-11-29 20:26 UTC | NEW CODE: SETSAIL for 3 spins! |
-| Saber Simulator (draft) | `BLACKFRIDAY26` |  | 2026-11-27 21:11 UTC | New code "BLACKFRIDAY26" |
+| Saber Simulator (draft) | `HOLIDAY26` |  | 2026-12-04 22:28 UTC | New code "HOLIDAY26" |

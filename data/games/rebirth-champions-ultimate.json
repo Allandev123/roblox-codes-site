@@ -1,7 +1,7 @@
 {
   "slug": "rebirth-champions-ultimate",
   "name": "Rebirth Champions: Ultimate",
-  "robloxName": "[✨] Rebirth Champions: Ultimate",
+  "robloxName": "[🔥] Rebirth Champions: Ultimate",
   "placeId": 74260430392611,
   "universeId": 7178032757,
   "gameUrl": "https://www.roblox.com/games/74260430392611/Rebirth-Champions-Ultimate",
@@ -25,7 +25,7 @@
       "reward": "Free boost (Luck Potion, Grape and Apple)",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:38.732Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:58.945Z"
@@ -33,16 +33,16 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 5101,
-    "visits": 257861754,
-    "favorites": 154828,
-    "updated": "2026-12-03T20:25:54.423Z",
+    "playing": 5659,
+    "visits": 257940688,
+    "favorites": 154870,
+    "updated": "2026-12-04T18:59:09.375Z",
     "created": "2025-02-01T08:45:07.927Z",
     "maxPlayers": 10,
-    "upVotes": 233028,
+    "upVotes": 233032,
     "downVotes": 6012
   },
   "added": "2026-09-29T16:13:38.732Z",
-  "lastChecked": "2026-12-04T14:44:09.398Z",
+  "lastChecked": "2026-12-04T22:28:17.322Z",
   "lastChanged": "2026-10-13T01:59:58.945Z"
 }

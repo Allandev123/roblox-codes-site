@@ -25,7 +25,7 @@
       "reward": "3 Crate Luck Potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:28.540Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-12-03T02:04:33.910Z",
-      "lastSeen": "2026-12-04T14:44:09.398Z",
+      "lastSeen": "2026-12-04T22:28:17.322Z",
       "source": "description",
       "approved": false,
       "context": "X3 LUCK + CODE: \"CARSMAS\""
@@ -43,17 +43,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 3452,
-    "visits": 41322336,
-    "favorites": 486836,
+    "playing": 2719,
+    "visits": 41429320,
+    "favorites": 487635,
     "updated": "2026-12-04T02:49:15.864Z",
     "created": "2026-08-09T20:58:41.401Z",
     "maxPlayers": 6,
-    "upVotes": 65998,
-    "downVotes": 4120
+    "upVotes": 66101,
+    "downVotes": 4134
   },
   "added": "2026-09-29T16:13:28.540Z",
-  "lastChecked": "2026-12-04T14:44:09.398Z",
+  "lastChecked": "2026-12-04T22:28:17.322Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
