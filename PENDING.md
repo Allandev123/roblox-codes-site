@@ -15,7 +15,7 @@ node scripts/review.mjs
 | Bubble Gum Simulator (draft) | `yeti` | 8 Hours of 2x Luck & Hatch Speed | 2026-11-07 00:53 UTC | Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed! |
 | Dream Car Collection | `CARSMAS` |  | 2026-12-03 02:04 UTC | X3 LUCK + CODE: "CARSMAS" |
 | Dudes Battlegrounds | `UPD76` |  | 2026-11-27 01:41 UTC | CODES: UPD76 / 2MFAVS / 190KLIKES / 2MGROUP |
-| Midnight Chasers: Highway Racing (draft) | `ThanksFor1M` |  | 2026-11-07 17:43 UTC | Current Code: "ThanksFor1M" |
+| Midnight Chasers: Highway Racing (draft) | `ThanksFor1M01` |  | 2026-12-05 17:55 UTC | Current Code: "ThanksFor1M01" |
 | +1 Hacker Evolve | `600LIKES` | FREE rewards | 2026-11-08 19:38 UTC | Use code "600LIKES" for FREE rewards! |
 | +1 Loot To Forge | `1BVISITS` |  | 2026-11-06 10:47 UTC | NEW CODE:PET\1BVISITS |
 | Roll a Fisherman (draft) | `SETSAIL` | 3 spins | 2026-11-29 20:26 UTC | NEW CODE: SETSAIL for 3 spins! |
