@@ -25,7 +25,7 @@
       "reward": "Free boost (Luck Potion, Grape and Apple)",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:38.732Z",
-      "lastSeen": "2026-12-04T22:28:17.322Z",
+      "lastSeen": "2026-12-05T07:37:27.433Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:58.945Z"
@@ -33,16 +33,16 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 5659,
-    "visits": 257940688,
-    "favorites": 154870,
+    "playing": 5424,
+    "visits": 258024839,
+    "favorites": 154878,
     "updated": "2026-12-04T18:59:09.375Z",
     "created": "2025-02-01T08:45:07.927Z",
     "maxPlayers": 10,
-    "upVotes": 233032,
-    "downVotes": 6012
+    "upVotes": 233035,
+    "downVotes": 6011
   },
   "added": "2026-09-29T16:13:38.732Z",
-  "lastChecked": "2026-12-04T22:28:17.322Z",
+  "lastChecked": "2026-12-05T07:37:27.433Z",
   "lastChanged": "2026-10-13T01:59:58.945Z"
 }

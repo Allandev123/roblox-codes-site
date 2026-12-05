@@ -25,7 +25,7 @@
       "reward": "250 Race Points",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:52.325Z",
-      "lastSeen": "2026-12-04T22:28:17.322Z",
+      "lastSeen": "2026-12-05T07:37:27.433Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "2,500 Wins",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:52.325Z",
-      "lastSeen": "2026-12-04T22:28:17.322Z",
+      "lastSeen": "2026-12-05T07:37:27.433Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -45,7 +45,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-10-04T20:49:46.347Z",
-      "lastSeen": "2026-12-04T22:28:17.322Z",
+      "lastSeen": "2026-12-05T07:37:27.433Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:58.774Z"
@@ -53,17 +53,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 51,
-    "visits": 9241520,
-    "favorites": 28855,
+    "playing": 17,
+    "visits": 9248027,
+    "favorites": 28871,
     "updated": "2026-12-04T06:30:33.495Z",
     "created": "2026-08-16T22:22:25.302Z",
     "maxPlayers": 16,
-    "upVotes": 7788,
-    "downVotes": 1803
+    "upVotes": 7790,
+    "downVotes": 1804
   },
   "added": "2026-09-29T16:13:52.325Z",
-  "lastChecked": "2026-12-04T22:28:17.322Z",
+  "lastChecked": "2026-12-05T07:37:27.433Z",
   "lastChanged": "2026-10-13T01:59:58.774Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

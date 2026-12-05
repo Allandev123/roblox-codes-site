@@ -1,7 +1,7 @@
 {
   "slug": "bedwars",
   "name": "BedWars",
-  "robloxName": "[🦃Cornucopia] BedWars",
+  "robloxName": "[❄️ ADVENT] BedWars",
   "placeId": 6872265039,
   "universeId": 2619619496,
   "gameUrl": "https://www.roblox.com/games/6872265039/BedWars",
@@ -21,16 +21,16 @@
   "codes": [],
   "expired": [],
   "stats": {
-    "playing": 20909,
-    "visits": 11884469087,
-    "favorites": 4678440,
-    "updated": "2026-12-03T02:46:28.536Z",
+    "playing": 24720,
+    "visits": 11885769447,
+    "favorites": 4678902,
+    "updated": "2026-12-05T02:20:51.085Z",
     "created": "2021-05-27T15:14:38.887Z",
     "maxPlayers": 40,
-    "upVotes": 2501994,
-    "downVotes": 537517
+    "upVotes": 2502225,
+    "downVotes": 537548
   },
   "added": "2026-09-29T17:09:01.875Z",
-  "lastChecked": "2026-12-04T22:28:17.322Z",
+  "lastChecked": "2026-12-05T07:37:27.433Z",
   "lastChanged": "2026-09-29T17:09:01.875Z"
 }
