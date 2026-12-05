@@ -46,8 +46,8 @@
   "expired": [],
   "stats": {
     "playing": 1,
-    "visits": 896169,
-    "favorites": 33437,
+    "visits": 896186,
+    "favorites": 33435,
     "updated": "2026-11-04T15:42:20.76Z",
     "created": "2026-10-01T08:36:03.468Z",
     "maxPlayers": 8,
@@ -55,7 +55,7 @@
     "downVotes": 336
   },
   "added": "2026-10-19T22:03:44.283Z",
-  "lastChecked": "2026-12-05T17:55:40.747Z",
+  "lastChecked": "2026-12-05T23:59:30.720Z",
   "lastChanged": "2026-10-19T22:03:45.417Z",
   "faq": [
     {

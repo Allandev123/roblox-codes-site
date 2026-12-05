@@ -25,7 +25,7 @@
       "reward": "GIFT",
       "status": "active",
       "firstSeen": "2026-10-04T20:49:46.347Z",
-      "lastSeen": "2026-12-05T17:55:40.747Z",
+      "lastSeen": "2026-12-05T23:59:30.720Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-13T01:59:58.438Z"
@@ -43,16 +43,16 @@
   ],
   "stats": {
     "playing": 18,
-    "visits": 13995740,
-    "favorites": 528096,
+    "visits": 13996129,
+    "favorites": 528088,
     "updated": "2026-11-14T19:20:34.334Z",
     "created": "2026-08-15T22:24:52.952Z",
     "maxPlayers": 16,
-    "upVotes": 122542,
-    "downVotes": 4829
+    "upVotes": 122544,
+    "downVotes": 4830
   },
   "added": "2026-09-29T16:13:37.053Z",
-  "lastChecked": "2026-12-05T17:55:40.747Z",
+  "lastChecked": "2026-12-05T23:59:30.720Z",
   "lastChanged": "2026-10-13T01:59:58.438Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
