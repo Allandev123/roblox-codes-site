@@ -25,7 +25,7 @@
       "reward": "Free potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:44.702Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 1738,
-    "visits": 48768367,
-    "favorites": 301482,
+    "playing": 1601,
+    "visits": 48805940,
+    "favorites": 301515,
     "updated": "2026-12-05T20:36:04.537Z",
     "created": "2026-01-18T18:09:14.383Z",
     "maxPlayers": 10,
-    "upVotes": 131441,
+    "upVotes": 131462,
     "downVotes": 2702
   },
   "added": "2026-09-29T16:13:44.702Z",
-  "lastChecked": "2026-12-05T23:59:30.720Z",
+  "lastChecked": "2026-12-06T07:24:26.249Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

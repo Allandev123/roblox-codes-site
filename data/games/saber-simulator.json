@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-12-04T22:28:17.322Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": false,
       "context": "New code \"HOLIDAY26\""
@@ -58,17 +58,17 @@
     }
   ],
   "stats": {
-    "playing": 2070,
-    "visits": 649241445,
-    "favorites": 2038742,
-    "updated": "2026-12-04T18:31:10.728Z",
+    "playing": 2080,
+    "visits": 649266605,
+    "favorites": 2038763,
+    "updated": "2026-12-06T00:12:17.908Z",
     "created": "2019-09-07T00:35:42.387Z",
     "maxPlayers": 20,
-    "upVotes": 571132,
-    "downVotes": 90817
+    "upVotes": 571137,
+    "downVotes": 90816
   },
   "added": "2026-09-29T16:14:11.984Z",
-  "lastChecked": "2026-12-05T23:59:30.720Z",
+  "lastChecked": "2026-12-06T07:24:26.249Z",
   "lastChanged": "2026-10-24T04:31:09.217Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

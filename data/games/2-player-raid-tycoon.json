@@ -25,7 +25,7 @@
       "reward": "1,000 Cash, 1 Guard Ticket",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:40.375Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-02T10:56:19.672Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": false,
       "context": "USE CODE 'TY14000' IN THE SHOP!!!"
@@ -68,17 +68,17 @@
     }
   ],
   "stats": {
-    "playing": 509,
-    "visits": 13933994,
-    "favorites": 55147,
+    "playing": 479,
+    "visits": 13945359,
+    "favorites": 55195,
     "updated": "2026-11-21T17:49:06.47Z",
     "created": "2026-09-05T01:40:15.35Z",
     "maxPlayers": 12,
-    "upVotes": 15502,
-    "downVotes": 2032
+    "upVotes": 15518,
+    "downVotes": 2034
   },
   "added": "2026-09-29T16:13:40.375Z",
-  "lastChecked": "2026-12-05T23:59:30.720Z",
+  "lastChecked": "2026-12-06T07:24:26.249Z",
   "lastChanged": "2026-11-02T10:56:19.672Z",
   "faq": [
     {

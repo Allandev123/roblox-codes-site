@@ -127,17 +127,17 @@
     }
   ],
   "stats": {
-    "playing": 32336,
-    "visits": 36046573023,
-    "favorites": 11497845,
-    "updated": "2026-12-05T23:42:07.714Z",
+    "playing": 30204,
+    "visits": 36047325438,
+    "favorites": 11498820,
+    "updated": "2026-12-06T00:50:11.808Z",
     "created": "2025-03-25T22:32:09.437Z",
     "maxPlayers": 4,
-    "upVotes": 9454164,
-    "downVotes": 1057825
+    "upVotes": 9454368,
+    "downVotes": 1057845
   },
   "added": "2026-09-29T17:52:25.313Z",
-  "lastChecked": "2026-12-05T23:59:30.720Z",
+  "lastChecked": "2026-12-06T07:24:26.249Z",
   "lastChanged": "2026-09-29T17:51:58.319Z",
   "faq": [
     {

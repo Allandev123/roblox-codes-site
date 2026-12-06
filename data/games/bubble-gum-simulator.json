@@ -25,7 +25,7 @@
       "reward": "8 Hours of 2x Luck & Hatch Speed",
       "status": "active",
       "firstSeen": "2026-11-07T00:53:47.137Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": false,
       "context": "Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed!"
@@ -35,7 +35,7 @@
       "reward": "8 Hours of 2x Luck & Hatch Speed",
       "status": "active",
       "firstSeen": "2026-11-07T00:53:47.137Z",
-      "lastSeen": "2026-12-05T23:59:30.720Z",
+      "lastSeen": "2026-12-06T07:24:26.249Z",
       "source": "description",
       "approved": false,
       "context": "Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed!"
@@ -76,17 +76,17 @@
     }
   ],
   "stats": {
-    "playing": 666,
-    "visits": 1255180992,
-    "favorites": 3319769,
+    "playing": 691,
+    "visits": 1255187896,
+    "favorites": 3319759,
     "updated": "2026-11-07T03:02:38.165Z",
     "created": "2018-10-23T13:18:21.007Z",
     "maxPlayers": 10,
-    "upVotes": 1056028,
-    "downVotes": 136838
+    "upVotes": 1056033,
+    "downVotes": 136839
   },
   "added": "2026-09-29T16:13:47.948Z",
-  "lastChecked": "2026-12-05T23:59:30.720Z",
+  "lastChecked": "2026-12-06T07:24:26.249Z",
   "lastChanged": "2026-10-22T17:06:44.312Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
