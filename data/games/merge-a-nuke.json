@@ -25,7 +25,7 @@
       "reward": "Cash or Nuclear Waste",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:33.869Z",
-      "lastSeen": "2026-12-07T00:09:46.040Z",
+      "lastSeen": "2026-12-07T07:58:30.761Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 1927,
-    "visits": 464116970,
-    "favorites": 2154701,
+    "playing": 2209,
+    "visits": 464203484,
+    "favorites": 2155055,
     "updated": "2026-12-06T05:03:00.704Z",
     "created": "2026-05-21T13:45:07.797Z",
     "maxPlayers": 8,
-    "upVotes": 794233,
-    "downVotes": 44590
+    "upVotes": 794289,
+    "downVotes": 44594
   },
   "added": "2026-09-29T16:13:33.869Z",
-  "lastChecked": "2026-12-07T00:09:46.040Z",
+  "lastChecked": "2026-12-07T07:58:30.761Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

@@ -25,7 +25,7 @@
       "reward": "3 Crate Luck Potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:28.540Z",
-      "lastSeen": "2026-12-07T00:09:46.040Z",
+      "lastSeen": "2026-12-07T07:58:30.761Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 3801,
-    "visits": 42163074,
-    "favorites": 493467,
+    "playing": 2510,
+    "visits": 42252919,
+    "favorites": 494172,
     "updated": "2026-12-06T15:24:55.463Z",
     "created": "2026-08-09T20:58:41.401Z",
     "maxPlayers": 6,
-    "upVotes": 66866,
-    "downVotes": 4187
+    "upVotes": 66955,
+    "downVotes": 4194
   },
   "added": "2026-09-29T16:13:28.540Z",
-  "lastChecked": "2026-12-07T00:09:46.040Z",
+  "lastChecked": "2026-12-07T07:58:30.761Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
