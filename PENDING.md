@@ -8,7 +8,7 @@ node scripts/review.mjs
 
 | Game | Code | Reward | First seen | Description line |
 |---|---|---|---|---|
-| 2 Player Raid Tycoon | `TY14000` |  | 2026-11-02 10:56 UTC | USE CODE 'TY14000' IN THE SHOP!!! |
+| 2 Player Raid Tycoon | `TY15000` |  | 2026-12-07 22:47 UTC | USE CODE 'TY15000' IN THE SHOP!!! |
 | Anime Fighting Simulator (draft) | `NewPassWhoDis` | FREE rewards | 2026-12-05 23:59 UTC | Use Code "NewPassWhoDis" for FREE rewards! |
 | Bubble Gum Simulator (draft) | `winter` | 8 Hours of 2x Luck & Hatch Speed | 2026-11-07 00:53 UTC | Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed! |
 | Bubble Gum Simulator (draft) | `yeti` | 8 Hours of 2x Luck & Hatch Speed | 2026-11-07 00:53 UTC | Use code 'winter' & 'yeti' for 8 Hours of 2x Luck & Hatch Speed! |

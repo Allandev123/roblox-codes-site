@@ -1,7 +1,7 @@
 {
   "slug": "2-player-raid-tycoon",
   "name": "2 Player Raid Tycoon",
-  "robloxName": "[UPD] 2 Player Raid Tycoon",
+  "robloxName": "2 Player Raid Tycoon",
   "placeId": 126710589265077,
   "universeId": 10765167636,
   "gameUrl": "https://www.roblox.com/games/126710589265077/2-Player-Raid-Tycoon",
@@ -25,20 +25,20 @@
       "reward": "1,000 Cash, 1 Guard Ticket",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:40.375Z",
-      "lastSeen": "2026-12-07T07:58:30.761Z",
+      "lastSeen": "2026-12-07T22:47:37.937Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
     },
     {
-      "code": "TY14000",
+      "code": "TY15000",
       "reward": null,
       "status": "active",
-      "firstSeen": "2026-11-02T10:56:19.672Z",
-      "lastSeen": "2026-12-07T07:58:30.761Z",
+      "firstSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-07T22:47:37.937Z",
       "source": "description",
       "approved": false,
-      "context": "USE CODE 'TY14000' IN THE SHOP!!!"
+      "context": "USE CODE 'TY15000' IN THE SHOP!!!"
     }
   ],
   "expired": [
@@ -68,17 +68,17 @@
     }
   ],
   "stats": {
-    "playing": 251,
-    "visits": 13980634,
-    "favorites": 55335,
-    "updated": "2026-12-07T05:26:03.968Z",
+    "playing": 442,
+    "visits": 13996405,
+    "favorites": 55396,
+    "updated": "2026-12-07T14:22:34.487Z",
     "created": "2026-09-05T01:40:15.35Z",
     "maxPlayers": 12,
-    "upVotes": 15548,
-    "downVotes": 2040
+    "upVotes": 15560,
+    "downVotes": 2049
   },
   "added": "2026-09-29T16:13:40.375Z",
-  "lastChecked": "2026-12-07T07:58:30.761Z",
+  "lastChecked": "2026-12-07T22:47:37.937Z",
   "lastChanged": "2026-11-02T10:56:19.672Z",
   "faq": [
     {
