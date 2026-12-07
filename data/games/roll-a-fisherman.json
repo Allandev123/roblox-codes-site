@@ -1,7 +1,7 @@
 {
   "slug": "roll-a-fisherman",
   "name": "Roll a Fisherman",
-  "robloxName": "[⛵ SET SAIL] Roll a Fisherman 🎣",
+  "robloxName": "[🦀 BIG HAUL] Roll a Fisherman 🎣",
   "placeId": 90920025162454,
   "universeId": 10636331438,
   "gameUrl": "https://www.roblox.com/games/90920025162454/Roll-a-Fisherman",
@@ -21,14 +21,14 @@
   "notes": "Roll a Fisherman is an idle fishing tycoon from the FISH X SPEEDI group, released on Roblox in August 2026. You roll for fishermen of different rarities, place them on your dock, and they reel in fish that you set on stands to earn cash. That cash goes into upgrades and more rolls, and your fish keep earning while you are offline.\n\nThe game uses two currencies, cash and gold, plus spins for extra rolls, and its codes hand out a mix of all three. Free spins are the most useful early on because they give more chances at better fishermen. New codes have arrived with each numbered update and new feature, and the developers list them on the game's Roblox page and in their Discord.",
   "codes": [
     {
-      "code": "SETSAIL",
+      "code": "BIGHAUL",
       "reward": "3 spins",
       "status": "active",
-      "firstSeen": "2026-11-29T20:26:51.745Z",
-      "lastSeen": "2026-12-06T17:49:52.084Z",
+      "firstSeen": "2026-12-07T00:09:46.040Z",
+      "lastSeen": "2026-12-07T00:09:46.040Z",
       "source": "description",
       "approved": false,
-      "context": "NEW CODE: SETSAIL for 3 spins!"
+      "context": "Use code BIGHAUL for 3 spins!"
     }
   ],
   "expired": [
@@ -98,17 +98,17 @@
     }
   ],
   "stats": {
-    "playing": 88,
-    "visits": 16841370,
-    "favorites": 448501,
-    "updated": "2026-12-05T18:44:11.774Z",
+    "playing": 106,
+    "visits": 16843407,
+    "favorites": 448487,
+    "updated": "2026-12-06T22:13:01.702Z",
     "created": "2026-08-05T14:47:20.106Z",
     "maxPlayers": 6,
-    "upVotes": 103734,
+    "upVotes": 103736,
     "downVotes": 1941
   },
   "added": "2026-09-29T16:13:32.278Z",
-  "lastChecked": "2026-12-06T17:49:52.084Z",
+  "lastChecked": "2026-12-07T00:09:46.040Z",
   "lastChanged": "2026-11-23T21:29:10.890Z",
   "faq": [
     {
