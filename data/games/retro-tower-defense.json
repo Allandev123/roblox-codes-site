@@ -25,7 +25,7 @@
       "reward": "100 Tix",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:03.031Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "Tix",
       "status": "active",
       "firstSeen": "2026-09-29T16:15:34.324Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -45,7 +45,7 @@
       "reward": "100 Tix",
       "status": "active",
       "firstSeen": "2026-09-29T16:15:34.324Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -53,17 +53,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 2005,
-    "visits": 190732608,
-    "favorites": 176862,
+    "playing": 1291,
+    "visits": 190823228,
+    "favorites": 176918,
     "updated": "2026-12-07T16:14:56.876Z",
     "created": "2025-05-20T16:48:11.753Z",
     "maxPlayers": 30,
-    "upVotes": 110331,
+    "upVotes": 110354,
     "downVotes": 10186
   },
   "added": "2026-09-29T16:14:03.031Z",
-  "lastChecked": "2026-12-07T22:47:37.937Z",
+  "lastChecked": "2026-12-08T10:52:47.263Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

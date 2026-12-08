@@ -25,7 +25,7 @@
       "reward": "2 Race Rolls and 1 Watermelon",
       "status": "active",
       "firstSeen": "2026-10-15T13:39:01.221Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-10-15T13:39:08.781Z",
@@ -36,7 +36,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-06T10:47:23.429Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": false,
       "context": "NEW CODE:PET\\1BVISITS"
@@ -77,17 +77,17 @@
     }
   ],
   "stats": {
-    "playing": 618,
-    "visits": 101026979,
-    "favorites": 3835788,
+    "playing": 900,
+    "visits": 101058190,
+    "favorites": 3836931,
     "updated": "2026-12-07T07:36:19.921Z",
     "created": "2026-08-12T01:10:29.354Z",
     "maxPlayers": 8,
-    "upVotes": 180286,
-    "downVotes": 6480
+    "upVotes": 180302,
+    "downVotes": 6481
   },
   "added": "2026-09-29T16:13:10.553Z",
-  "lastChecked": "2026-12-07T22:47:37.937Z",
+  "lastChecked": "2026-12-08T10:52:47.263Z",
   "lastChanged": "2026-11-26T16:48:55.222Z",
   "faq": [
     {

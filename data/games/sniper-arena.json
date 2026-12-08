@@ -1,7 +1,7 @@
 {
   "slug": "sniper-arena",
   "name": "Sniper Arena",
-  "robloxName": "[🦃BLACKFRIDAY] Sniper Arena",
+  "robloxName": "Sniper Arena",
   "placeId": 122446657157717,
   "universeId": 9534705677,
   "gameUrl": "https://www.roblox.com/games/122446657157717/Sniper-Arena",
@@ -131,17 +131,17 @@
     }
   ],
   "stats": {
-    "playing": 3232,
-    "visits": 389651549,
-    "favorites": 4556214,
-    "updated": "2026-12-07T11:40:20.586Z",
+    "playing": 5985,
+    "visits": 389982109,
+    "favorites": 4562296,
+    "updated": "2026-12-08T10:48:42.658Z",
     "created": "2026-01-10T05:55:56.67Z",
     "maxPlayers": 20,
-    "upVotes": 359737,
-    "downVotes": 32522
+    "upVotes": 359999,
+    "downVotes": 32541
   },
   "added": "2026-09-29T18:36:09.431Z",
-  "lastChecked": "2026-12-07T22:47:37.937Z",
+  "lastChecked": "2026-12-08T10:52:47.263Z",
   "lastChanged": "2026-09-29T18:35:26.812Z",
   "faq": [
     {

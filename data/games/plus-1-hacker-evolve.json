@@ -59,7 +59,7 @@
       "reward": "FREE rewards",
       "status": "active",
       "firstSeen": "2026-11-08T19:38:47.031Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": false,
       "context": "Use code \"600LIKES\" for FREE rewards!"
@@ -75,17 +75,17 @@
     }
   ],
   "stats": {
-    "playing": 353,
-    "visits": 5059270,
-    "favorites": 135508,
+    "playing": 193,
+    "visits": 5071229,
+    "favorites": 135863,
     "updated": "2026-11-28T16:46:59.417Z",
     "created": "2026-10-20T20:52:43.241Z",
     "maxPlayers": 9,
-    "upVotes": 4467,
-    "downVotes": 445
+    "upVotes": 4474,
+    "downVotes": 446
   },
   "added": "2026-11-07T19:58:58.754Z",
-  "lastChecked": "2026-12-07T22:47:37.937Z",
+  "lastChecked": "2026-12-08T10:52:47.263Z",
   "lastChanged": "2026-11-07T21:00:00.000Z",
   "codeChannels": "The game description says a new code comes when the game reaches 250 likes, so liking the game helps unlock the next one",
   "redeemImage": "plus-1-hacker-evolve-redeem.webp",

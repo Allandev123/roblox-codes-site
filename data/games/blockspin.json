@@ -25,7 +25,7 @@
       "reward": "$500 cash (new players only)",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:13.775Z",
-      "lastSeen": "2026-12-07T22:47:37.937Z",
+      "lastSeen": "2026-12-08T10:52:47.263Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 13719,
-    "visits": 1376353992,
-    "favorites": 1017776,
+    "playing": 11309,
+    "visits": 1376852184,
+    "favorites": 1017991,
     "updated": "2026-12-06T18:10:41.901Z",
     "created": "2024-11-06T14:19:35.68Z",
     "maxPlayers": 28,
-    "upVotes": 295631,
-    "downVotes": 78720
+    "upVotes": 295726,
+    "downVotes": 78739
   },
   "added": "2026-09-29T16:13:13.775Z",
-  "lastChecked": "2026-12-07T22:47:37.937Z",
+  "lastChecked": "2026-12-08T10:52:47.263Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {
