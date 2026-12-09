@@ -1,7 +1,7 @@
 {
   "slug": "build-the-pyramid",
   "name": "Build the Pyramid!",
-  "robloxName": "[Pt. 2 🎃] Build the Pyramid!",
+  "robloxName": "Build the Pyramid!",
   "placeId": 123720558354386,
   "universeId": 10765012427,
   "gameUrl": "https://www.roblox.com/games/123720558354386/Build-the-Pyramid",
@@ -89,17 +89,17 @@
     }
   ],
   "stats": {
-    "playing": 183,
-    "visits": 54979166,
-    "favorites": 197313,
-    "updated": "2026-10-25T05:28:33.308Z",
+    "playing": 340,
+    "visits": 54988811,
+    "favorites": 197309,
+    "updated": "2026-12-09T00:36:30.313Z",
     "created": "2026-09-03T20:26:45.061Z",
     "maxPlayers": 100,
-    "upVotes": 130923,
-    "downVotes": 7606
+    "upVotes": 130928,
+    "downVotes": 7607
   },
   "added": "2026-09-29T18:35:37.952Z",
-  "lastChecked": "2026-12-08T23:30:16.107Z",
+  "lastChecked": "2026-12-09T11:11:12.652Z",
   "lastChanged": "2026-10-02T14:22:00.000Z",
   "faq": [
     {
