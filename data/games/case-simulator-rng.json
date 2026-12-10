@@ -25,7 +25,7 @@
       "reward": "Trait rolls",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:56.369Z",
-      "lastSeen": "2026-12-09T11:11:12.652Z",
+      "lastSeen": "2026-12-10T02:56:24.381Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 838,
-    "visits": 17054486,
-    "favorites": 207202,
-    "updated": "2026-12-09T05:46:41.958Z",
+    "playing": 830,
+    "visits": 17101736,
+    "favorites": 207246,
+    "updated": "2026-12-09T20:30:45.153Z",
     "created": "2025-09-29T04:42:35.12Z",
     "maxPlayers": 20,
-    "upVotes": 131765,
-    "downVotes": 4587
+    "upVotes": 131783,
+    "downVotes": 4600
   },
   "added": "2026-09-29T16:13:56.369Z",
-  "lastChecked": "2026-12-09T11:11:12.652Z",
+  "lastChecked": "2026-12-10T02:56:24.381Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

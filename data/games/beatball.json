@@ -25,7 +25,7 @@
       "reward": "Melodia de Verão goal sound",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:00.591Z",
-      "lastSeen": "2026-12-09T11:11:12.652Z",
+      "lastSeen": "2026-12-10T02:56:24.381Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "Comic cosmetic",
       "status": "active",
       "firstSeen": "2026-09-29T16:14:00.591Z",
-      "lastSeen": "2026-12-09T11:11:12.652Z",
+      "lastSeen": "2026-12-10T02:56:24.381Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -43,17 +43,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 211,
-    "visits": 125913167,
-    "favorites": 386159,
+    "playing": 2383,
+    "visits": 126043807,
+    "favorites": 386370,
     "updated": "2026-12-04T16:38:30.401Z",
     "created": "2026-06-21T16:53:57.412Z",
     "maxPlayers": 8,
-    "upVotes": 31147,
-    "downVotes": 10708
+    "upVotes": 31201,
+    "downVotes": 10714
   },
   "added": "2026-09-29T16:14:00.591Z",
-  "lastChecked": "2026-12-09T11:11:12.652Z",
+  "lastChecked": "2026-12-10T02:56:24.381Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "faq": [
     {

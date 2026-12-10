@@ -114,17 +114,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 20,
-    "visits": 11159362,
-    "favorites": 500495,
+    "playing": 14,
+    "visits": 11161147,
+    "favorites": 500499,
     "updated": "2026-12-05T21:50:40.028Z",
     "created": "2026-06-24T14:37:22.212Z",
     "maxPlayers": 8,
-    "upVotes": 12620,
-    "downVotes": 1340
+    "upVotes": 12619,
+    "downVotes": 1341
   },
   "added": "2026-09-29T18:36:04.292Z",
-  "lastChecked": "2026-12-09T11:11:12.652Z",
+  "lastChecked": "2026-12-10T02:56:24.381Z",
   "lastChanged": "2026-09-29T18:35:26.812Z",
   "faq": [
     {
