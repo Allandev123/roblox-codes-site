@@ -25,7 +25,7 @@
       "reward": "Free boosts",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:17.066Z",
-      "lastSeen": "2026-12-10T18:00:07.695Z",
+      "lastSeen": "2026-12-11T09:10:34.724Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 2334,
-    "visits": 131686802,
-    "favorites": 142560,
+    "playing": 1940,
+    "visits": 131775224,
+    "favorites": 142601,
     "updated": "2026-12-08T20:18:18.009Z",
     "created": "2026-07-14T15:26:28.559Z",
     "maxPlayers": 10,
-    "upVotes": 41368,
-    "downVotes": 1547
+    "upVotes": 41376,
+    "downVotes": 1548
   },
   "added": "2026-09-29T16:13:17.066Z",
-  "lastChecked": "2026-12-10T18:00:07.695Z",
+  "lastChecked": "2026-12-11T09:10:34.724Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
