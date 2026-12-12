@@ -11,7 +11,7 @@
   "icon": "plus-1-dmg-fps-icon.webp",
   "thumb": "plus-1-dmg-fps-thumb.webp",
   "autoApprove": false,
-  "draft": false,
+  "draft": true,
   "redeem": [
     "Launch +1 DMG FPS on Roblox and wait for your character to fully load.",
     "Click the Rewards button in the menu on the left side of the screen.",

@@ -11,7 +11,7 @@
   "icon": "that-freekick-challenge-icon.webp",
   "thumb": "that-freekick-challenge-thumb.webp",
   "autoApprove": false,
-  "draft": false,
+  "draft": true,
   "redeem": [
     "Launch That Freekick Challenge on Roblox and finish the tutorial.",
     "Click the Misc. button in the top-left corner, then open Settings.",

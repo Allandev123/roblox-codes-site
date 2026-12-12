@@ -11,7 +11,7 @@
   "icon": "legacy-piece-icon.webp",
   "thumb": "legacy-piece-thumb.webp",
   "autoApprove": false,
-  "draft": false,
+  "draft": true,
   "redeem": [
     "Launch Legacy Piece on Roblox, press Play and wait for your character to load.",
     "Click the Settings button (the gear icon) on the left side of the screen.",

@@ -31,7 +31,7 @@ Before you open every menu, check the edges of the screen for one of these:
 
 Open the Shop (some games call it the Store) and scroll down. In most of these games the code box is at the very bottom, so it's easy to miss.
 
-- [2 Player Raid Tycoon](/2-player-raid-tycoon-codes/) (Store)
+- 2 Player Raid Tycoon (Store)
 - [Blue Lock Farm](/blue-lock-farm-codes/)
 - [Case Simulator RNG](/case-simulator-rng-codes/)
 - [Immortality Incremental](/immortality-incremental-codes/) (scroll until you reach the Codes section)
@@ -75,7 +75,7 @@ The button sits right on the screen, so you only need to spot it.
 
 - [Beatball](/beatball-codes/): bottom-left of the lobby
 - [Murderers VS Sheriffs](/murderers-vs-sheriffs-codes/): top-right of the lobby
-- [+1 Skate Trickz Escape](/plus-1-skate-trickz-escape-codes/): left side
+- +1 Skate Trickz Escape: left side
 - [untitled boxing game](/untitled-boxing-game-codes/): left side
 - [Dream Car Collection](/dream-car-collection-codes/): a small purple button in the bottom-right. If it isn't there, try the bottom of the Store.
 
@@ -86,14 +86,14 @@ These take an extra tap, so they are easy to miss.
 - [Anime Astral Simulator](/anime-astral-simulator-codes/): the Menu button in the top-right, then Codes.
 - [BlockSpin](/blockspin-codes/): the menu icon on the right, then the Codes tab. Pick promo or referral to match your code.
 - [Drift 36](/drift-36-codes/): the small arrow in the top-left, next to the chat icon, then Codes.
-- [+1 DMG FPS](/plus-1-dmg-fps-codes/): Rewards on the left, then the Code option with the "123" icon.
+- +1 DMG FPS: Rewards on the left, then the Code option with the "123" icon.
 - [Retro Tower Defense](/retro-tower-defense-codes/): Inventory on the left, then the gift box icon in the top-right of that window.
 
 ## Games that want the tutorial done first
 
 In some games, the code box stays hidden or won't work until you've finished the opening tutorial. If you're new, play through it first in:
 
-- [2 Player Raid Tycoon](/2-player-raid-tycoon-codes/) (also claim your side of the factory)
+- 2 Player Raid Tycoon (also claim your side of the factory)
 - [Beatball](/beatball-codes/)
 - [Case Simulator RNG](/case-simulator-rng-codes/) (some reports say you also need to reach Level 10)
 - [Dog Race](/dog-race-codes/) (a tutorial banner can cover the code box)
@@ -104,11 +104,11 @@ In some games, the code box stays hidden or won't work until you've finished the
 
 | Game | Where the code box is | Link |
 |---|---|---|
-| +1 DMG FPS | Rewards (left), then Code (123 icon) | [Codes](/plus-1-dmg-fps-codes/) |
+| +1 DMG FPS | Rewards (left), then Code (123 icon) | - |
 | +1 Loot To Forge | Shop (trolley icon, left), scroll to the bottom | [Codes](/plus-1-loot-to-forge-codes/) |
 | +1 Power Per Click | Settings gear (right side, near the top) | [Codes](/plus-1-power-per-click-codes/) |
-| +1 Skate Trickz Escape | Codes button (left side) | [Codes](/plus-1-skate-trickz-escape-codes/) |
-| 2 Player Raid Tycoon | Store (left), scroll to the bottom | [Codes](/2-player-raid-tycoon-codes/) |
+| +1 Skate Trickz Escape | Codes button (left side) | - |
+| 2 Player Raid Tycoon | Store (left), scroll to the bottom | - |
 | Anime Astral Simulator | Menu (top-right), then Codes | [Codes](/anime-astral-simulator-codes/) |
 | Anime Fighting Simulator | Shop (left), then Codes at the top | [Codes](/anime-fighting-simulator-codes/) |
 | Beatball | Codes button (bottom-left of the lobby) | [Codes](/beatball-codes/) |

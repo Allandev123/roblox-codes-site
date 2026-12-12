@@ -11,7 +11,7 @@
   "icon": "race-horses-icon.webp",
   "thumb": "race-horses-thumb.webp",
   "autoApprove": false,
-  "draft": false,
+  "draft": true,
   "redeem": [
     "Open Race Horses on Roblox and wait for your stable to load.",
     "Click the Codes button, a price tag icon on the left side of the screen.",

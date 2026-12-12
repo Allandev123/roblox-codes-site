@@ -259,6 +259,8 @@ main.wrap { padding-top: 28px; padding-bottom: 8px; }
 .prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1rem; }
 .prose li { margin-bottom: .4em; }
 .prose code { font: 600 .92em var(--mono); background: var(--tint); padding: 1px 6px; border-radius: 5px; }
+.prose pre.code { margin: 0 0 1rem; padding: 14px 16px; background: var(--tint); border: 1px solid var(--rule); border-radius: var(--r); overflow-x: auto; line-height: 1.5; tab-size: 4; }
+.prose pre.code code { display: block; font: 400 .86rem/1.5 var(--mono); background: none; padding: 0; border-radius: 0; white-space: pre; }
 .lead { font-size: 1.15rem; line-height: 1.5; }
 .callout { margin: 0 0 1rem; padding: 12px 16px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 var(--r) var(--r) 0; }
 .toc { margin: 18px 0 8px; padding: 12px 16px; background: var(--raised); border: 1px solid var(--rule); border-radius: var(--r); }

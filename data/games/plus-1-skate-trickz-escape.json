@@ -11,7 +11,7 @@
   "icon": "plus-1-skate-trickz-escape-icon.webp",
   "thumb": "plus-1-skate-trickz-escape-thumb.webp",
   "autoApprove": false,
-  "draft": false,
+  "draft": true,
   "redeem": [
     "Launch +1 Skate Trickz Escape and wait for the on-screen buttons to appear.",
     "Click the Codes button on the left side of the screen.",

@@ -75,7 +75,7 @@ Some games only accept codes once you've reached a certain point. These are the 
 | [Case Simulator RNG](/case-simulator-rng-codes/) | Reach Level 10 |
 | [BlockSpin](/blockspin-codes/) | Be a new player to use the referral code. A brand-new account may get an "Alt Account" error until it has played for 10 to 15 minutes |
 | [Roll a Fisherman](/roll-a-fisherman-codes/), [Beatball](/beatball-codes/), [+1 Loot To Forge](/plus-1-loot-to-forge-codes/) | Finish the tutorial |
-| [2 Player Raid Tycoon](/2-player-raid-tycoon-codes/) | Finish the tutorial and claim your side of the factory |
+| 2 Player Raid Tycoon | Finish the tutorial and claim your side of the factory |
 | [+1 Power Per Click](/plus-1-power-per-click-codes/) | Some codes need a set number of rebirths |
 
 **How to fix it:** play until you meet the requirement, then try the code again.
