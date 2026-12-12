@@ -1,7 +1,7 @@
 {
   "slug": "dudes-battlegrounds",
   "name": "Dudes Battlegrounds",
-  "robloxName": "[QUEEN!] Dudes Battlegrounds",
+  "robloxName": "Dudes Battlegrounds",
   "placeId": 14835828495,
   "universeId": 5112244393,
   "gameUrl": "https://www.roblox.com/games/14835828495/Dudes-Battlegrounds",
@@ -25,7 +25,7 @@
       "reward": "1,000 Vialites",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:54.726Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "800 Vialites",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:54.726Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -45,7 +45,7 @@
       "reward": "1 Fortune Wheel spin",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:54.726Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -55,7 +55,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-11-27T01:41:37.712Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": false,
       "context": "CODES: UPD76 | 2MFAVS | 190KLIKES | 2MGROUP"
@@ -72,17 +72,17 @@
     }
   ],
   "stats": {
-    "playing": 497,
-    "visits": 413105419,
-    "favorites": 2957832,
-    "updated": "2026-12-04T17:49:45.6Z",
+    "playing": 933,
+    "visits": 413179989,
+    "favorites": 2958098,
+    "updated": "2026-12-11T17:16:01.587Z",
     "created": "2023-09-21T06:28:35.55Z",
     "maxPlayers": 16,
-    "upVotes": 203112,
-    "downVotes": 48453
+    "upVotes": 203133,
+    "downVotes": 48458
   },
   "added": "2026-09-29T16:13:54.726Z",
-  "lastChecked": "2026-12-11T09:10:34.724Z",
+  "lastChecked": "2026-12-12T02:24:58.052Z",
   "lastChanged": "2026-11-27T01:41:37.712Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

@@ -25,7 +25,7 @@
       "reward": "FREE rewards",
       "status": "active",
       "firstSeen": "2026-12-05T23:59:30.720Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": false,
       "context": "Use Code \"NewPassWhoDis\" for FREE rewards!"
@@ -50,17 +50,17 @@
     }
   ],
   "stats": {
-    "playing": 2159,
-    "visits": 60470188,
-    "favorites": 539300,
+    "playing": 2433,
+    "visits": 60509471,
+    "favorites": 539470,
     "updated": "2026-12-11T06:58:53.386Z",
     "created": "2026-06-13T17:13:16.808Z",
     "maxPlayers": 24,
-    "upVotes": 186898,
-    "downVotes": 3382
+    "upVotes": 186963,
+    "downVotes": 3383
   },
   "added": "2026-09-29T16:13:30.684Z",
-  "lastChecked": "2026-12-11T09:10:34.724Z",
+  "lastChecked": "2026-12-12T02:24:58.052Z",
   "lastChanged": "2026-11-08T05:55:42.687Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

@@ -21,14 +21,14 @@
   "notes": "Saber Simulator is an HD Games title built on a simple loop: swing your saber to build Strength, sell that Strength for Coins, and spend the Coins on stronger sabers and upgrades from the shop. Strength also decides how hard you hit when fighting other players, and leaderboards rank the strongest. Crowns are a second currency tied to pets and progression, and updates keep adding classes, sabers and eggs.\n\nCodes mostly give Shiny, Rainbow and Void Charms, which go into powering up pets, along with Crowns and sometimes Coins. HD Games announces codes in its changelogs, Discord, X account and Roblox group, often with seasonal updates like the fall code in the current description.",
   "codes": [
     {
-      "code": "HOLIDAY26",
+      "code": "DASHINGSNOW",
       "reward": null,
       "status": "active",
-      "firstSeen": "2026-12-04T22:28:17.322Z",
-      "lastSeen": "2026-12-11T09:10:34.724Z",
+      "firstSeen": "2026-12-12T02:24:58.052Z",
+      "lastSeen": "2026-12-12T02:24:58.052Z",
       "source": "description",
       "approved": false,
-      "context": "New code \"HOLIDAY26\""
+      "context": "New code \"DASHINGSNOW\""
     }
   ],
   "expired": [
@@ -58,17 +58,17 @@
     }
   ],
   "stats": {
-    "playing": 1920,
-    "visits": 649656101,
-    "favorites": 2038986,
-    "updated": "2026-12-06T00:12:17.908Z",
+    "playing": 2198,
+    "visits": 649716253,
+    "favorites": 2039013,
+    "updated": "2026-12-11T18:05:35.888Z",
     "created": "2019-09-07T00:35:42.387Z",
     "maxPlayers": 20,
-    "upVotes": 571203,
+    "upVotes": 571217,
     "downVotes": 90820
   },
   "added": "2026-09-29T16:14:11.984Z",
-  "lastChecked": "2026-12-11T09:10:34.724Z",
+  "lastChecked": "2026-12-12T02:24:58.052Z",
   "lastChanged": "2026-10-24T04:31:09.217Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
