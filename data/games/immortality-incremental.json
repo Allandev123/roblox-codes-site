@@ -1,7 +1,7 @@
 {
   "slug": "immortality-incremental",
   "name": "Immortality Incremental",
-  "robloxName": "[🎄 CHRISTMAS] Immortality Incremental",
+  "robloxName": "[🎄 PART 2] Immortality Incremental",
   "placeId": 75317862071711,
   "universeId": 9584946743,
   "gameUrl": "https://www.roblox.com/games/75317862071711/Immortality-Incremental",
@@ -25,7 +25,7 @@
       "reward": "Free potions",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:44.702Z",
-      "lastSeen": "2026-12-12T02:24:58.052Z",
+      "lastSeen": "2026-12-12T18:01:09.944Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 1097,
-    "visits": 49432015,
-    "favorites": 301674,
-    "updated": "2026-12-11T00:47:35.706Z",
+    "playing": 1212,
+    "visits": 49492545,
+    "favorites": 301695,
+    "updated": "2026-12-12T17:37:51.238Z",
     "created": "2026-01-18T18:09:14.383Z",
     "maxPlayers": 10,
-    "upVotes": 131596,
-    "downVotes": 2719
+    "upVotes": 131611,
+    "downVotes": 2720
   },
   "added": "2026-09-29T16:13:44.702Z",
-  "lastChecked": "2026-12-12T02:24:58.052Z",
+  "lastChecked": "2026-12-12T18:01:09.944Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [
