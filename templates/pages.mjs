@@ -142,7 +142,7 @@ ${byPlayers.slice(0, 8).map(v => `        <li><a href="${v.path}"><img src="${v.
       <ul class="side-list">
 ${guides.slice(0, 5).map(gd => `        <li><a href="${gd.path}"><b>${esc(gd.short ?? gd.title)}</b><span>${gd.minutes} min read</span></a></li>`).join('\n')}
       </ul>
-      <a class="side-more" href="/guides/">All guides</a>
+      <a class="side-more" href="/articles/">All articles</a>
     </section>` : ''}
   </aside>
 </div>
@@ -393,7 +393,7 @@ export function authorBody({ site, views }) {
   <p>The whole process is on <a href="/how-we-check-codes/">How I check codes</a>.</p>
 
   <h2>The game I'm making</h2>
-  <p>I'm also building my own Roblox game, <a href="/blog/how-plus-1-nose-to-escape-started/">+1 Nose to Escape</a>, where you grow a Pinocchio nose and stretch it across lava. It's in testing now. I write about making it on <a href="/blog/">my blog</a>, and its codes will be on this site first.</p>
+  <p>I'm also building my own Roblox game, <a href="/blog/how-plus-1-nose-to-escape-started/">+1 Nose to Escape</a>, where you grow a Pinocchio nose and stretch it across lava. It's in testing now. I write about making it in <a href="/articles/">my articles</a>, and its codes will be on this site first.</p>
 
   <h2>Find me elsewhere</h2>
   <ul>
@@ -445,50 +445,48 @@ export function articleCard(gd, { lazy = true, date = true } = {}) {
   </a></li>`;
 }
 
-export function guidesIndexBody({ site, guides }) {
+export const slugify = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// one group per series, newest group first; codes help without a series gets its own group.
+// Used by the Articles page and the Articles menu in the header.
+export function topicGroups(articles) {
   const groups = new Map();
-  for (const gd of guides) {
-    const k = gd.series ?? 'Getting codes to work';
+  for (const art of [...articles].sort((x, y) => y.published.localeCompare(x.published))) {
+    const k = art.series ?? 'Getting codes to work';
     if (!groups.has(k)) groups.set(k, []);
-    groups.get(k).push(gd);
+    groups.get(k).push(art);
   }
-  let n = 0;
-  return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Guides</li></ol></nav>
-<header class="index-head">
-<h1>Guides</h1>
-<p class="dek">Practical guides for getting Roblox codes to work, from redeeming them to fixing codes that fail. By <a href="${authorPath(site)}" rel="author">${esc(site.author.name)}</a>.</p>
-</header>
-${[...groups].map(([name, list]) => `<section class="sec" aria-label="${esc(name)}">
-  <div class="sec-head"><h2>${esc(name)}</h2><span class="aside">${plural(list.length, 'guide')}</span></div>
-  <ul class="cards">
-${list.map(gd => articleCard({ ...gd, series: null }, { lazy: n++ > 2 })).join('\n')}
-  </ul>
-</section>`).join('\n')}`;
+  return groups;
 }
 
-export function blogIndexBody({ site, posts }) {
+export function articlesIndexBody({ site, articles }) {
   const a = site.author;
-  return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Blog</li></ol></nav>
+  const groups = topicGroups(articles);
+  let n = 0;
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Articles</li></ol></nav>
 <header class="index-head">
-<h1>Blog</h1>
-<p class="dek">Devlogs about +1 Nose to Escape, the Roblox game I'm making, plus stories from my years of making Roblox videos.</p>
+<h1>Articles</h1>
+<p class="dek">Roblox game guides, Roblox Studio tutorials, help with codes, game news and devlogs about the game I'm making.</p>
 </header>
 <div class="run-by sec">
   <img src="/img/${esc(a.image)}" alt="${esc(a.name)}" width="56" height="56">
   <p>Written by <a href="${authorPath(site)}" rel="author">${esc(a.name)}</a>, who plays Roblox, makes YouTube videos about it, and is now building a game.</p>
 </div>
-<ul class="cards sec">
-${posts.map((p, i) => articleCard(p, { lazy: i > 2 })).join('\n')}
-</ul>`;
+<nav class="series-jump sec" aria-label="Jump to a topic"><ul>${[...groups].map(([name, list]) => `<li><a href="#${slugify(name)}">${esc(name)} <span>${list.length}</span></a></li>`).join('')}</ul></nav>
+${[...groups].map(([name, list]) => `<section class="sec" id="${slugify(name)}" aria-label="${esc(name)}">
+  <div class="sec-head"><h2>${esc(name)}</h2><span class="aside">${plural(list.length, 'article')}</span></div>
+  <ul class="cards">
+${list.map(art => articleCard({ ...art, series: null }, { lazy: n++ > 2 })).join('\n')}
+  </ul>
+</section>`).join('\n')}`;
 }
 
 export function guideBody({ site, gd, games, more, section = 'Guides' }) {
   const toc = gd.headings.filter(h => h.level === 2);
-  const base = section === 'Blog' ? '/blog/' : '/guides/';
   const when = section === 'Blog'
     ? `${dateLong(gd.published)}${gd.updated !== gd.published ? ` · updated ${dateShort(gd.updated)}` : ''}`
     : `updated ${dateShort(gd.updated)}`;
-  return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="${base}">${section}</a></li><li aria-current="page">${esc(gd.short ?? gd.title)}</li></ol></nav>
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">${esc(gd.short ?? gd.title)}</li></ol></nav>
 <article class="prose">
   ${gd.series ? `<p class="kicker">${esc(gd.series)}</p>` : ''}
   <h1>${esc(gd.title)}</h1>
@@ -505,7 +503,7 @@ ${games.map(v => gameRow(v)).join('\n')}
   </ul>
 </section>` : ''}
 ${more.length ? `<section class="sec" aria-labelledby="more-guides-h">
-  <h2 id="more-guides-h">${section === 'Blog' ? 'More from the blog' : 'More guides'}</h2>
+  <h2 id="more-guides-h">More articles</h2>
   <ul class="cards">
 ${more.map(o => articleCard(o, {})).join('\n')}
   </ul>

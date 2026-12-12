@@ -86,11 +86,17 @@ ${ads && !noindex ? adsense(site.adsense?.client) : ''}
     <a class="brand" href="/" aria-label="${esc(site.siteName)} home"><img class="mark" src="/logo-64.png" alt="${esc(site.siteName)} logo" width="32" height="32"><span>RBXCodes<b>HQ</b></span></a>
     <nav class="nav" aria-label="Main">
       <div class="nav-links" id="nav-links">
-        <a href="/#games"${cur('games')}>Games</a>
-        ${site.hasGuides ? `<a href="/guides/"${cur('guides')}>Guides</a>` : ''}
-        <a href="/tools/"${cur('tools')}>Tools</a>
+        ${site.hasGuides || site.hasBlog ? `<details class="drop">
+          <summary${['guides', 'blog', 'articles', 'tools'].includes(nav) ? ' class="on"' : ''}>Articles<svg class="caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="drop-menu">
+            <a class="drop-all" href="/articles/"${cur('articles')}>All articles</a>
+            ${(site.articleTopics ?? []).map(t => `<a href="${t.href}">${esc(t.name)} <span>${t.n}</span></a>`).join('\n            ')}
+            <p class="drop-label">Tools</p>
+            <a href="/tools/devex-calculator/">DevEx calculator</a>
+            <a href="/tools/"${cur('tools')}>All tools</a>
+          </div>
+        </details>` : `<a href="/tools/"${cur('tools')}>Tools</a>`}
         ${site.hasUpdates ? `<a href="/updates/"${cur('updates')}>Updates</a>` : ''}
-        ${site.hasBlog ? `<a href="/blog/"${cur('blog')}>Blog</a>` : ''}
         <a href="/about/"${cur('about')}>About</a>
         <a href="/contact/"${cur('contact')}>Contact</a>
       </div>
@@ -121,10 +127,9 @@ ${body}
       <a href="/#games">All games</a>
     </nav>
     <nav class="foot-col" aria-labelledby="fc-read"><h2 id="fc-read">Guides and news</h2>
-      ${site.hasGuides ? '<a href="/guides/">All guides</a>' : ''}
+      ${site.hasGuides || site.hasBlog ? '<a href="/articles/">All articles</a>' : ''}
       <a href="/guides/how-to-redeem-roblox-codes/">How to redeem codes</a>
       <a href="/guides/roblox-code-not-working/">Code not working?</a>
-      ${site.hasBlog ? '<a href="/blog/">Blog</a>' : ''}
       ${site.hasUpdates ? '<a href="/updates/">Code updates</a>' : ''}
       <a href="/tools/devex-calculator/">DevEx calculator</a>
     </nav>

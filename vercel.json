@@ -7,6 +7,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/guides/",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

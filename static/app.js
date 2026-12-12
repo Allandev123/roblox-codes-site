@@ -35,6 +35,14 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && links?.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
   document.addEventListener('click', e => { if (links?.classList.contains('open') && !e.target.closest('.nav')) setMenu(false); });
 
+  // ---------------------------------------------------------------- header dropdown
+  // close the Articles menu on a click outside it or on Escape
+  const drop = $('.drop');
+  if (drop) {
+    document.addEventListener('click', e => { if (drop.open && !e.target.closest('.drop')) drop.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && drop.open) { drop.open = false; drop.querySelector('summary').focus(); } });
+  }
+
   // ---------------------------------------------------------------- back to top
   // shows once you've scrolled a couple of screens down
   const toTop = $('.to-top');

@@ -13,7 +13,7 @@ import sharp from 'sharp';
 import { ROOT, IMAGES_DIR, loadGames, settings as loadSettings, liveCodes, draftReason } from './lib/store.mjs';
 import { ogImage } from './lib/og.mjs';
 import { layout } from './templates/layout.mjs';
-import { HOME_FAQ, homeBody, gameBody, staticBody, notFoundBody, authorBody, authorPath, guidesIndexBody, guideBody, blogIndexBody, updatesBody } from './templates/pages.mjs';
+import { HOME_FAQ, homeBody, gameBody, staticBody, notFoundBody, authorBody, authorPath, articlesIndexBody, topicGroups, slugify, guideBody, updatesBody } from './templates/pages.mjs';
 import { parseFrontMatter, renderMarkdown } from './lib/markdown.mjs';
 import { about, method, contact, privacy, terms, disclaimer } from './templates/content.mjs';
 import { devexBody, DEVEX_FAQ, toolsIndexBody } from './templates/tools.mjs';
@@ -263,6 +263,8 @@ for (const gd of [...guides, ...posts]) gd.html = gd.html.replace(/<a href="(\/(
 const gameGuides = guides.filter(gd => gd.onGamePages).slice(0, 3);
 site.hasGuides = guides.length > 0;
 site.hasBlog = posts.length > 0;
+// topics for the Articles menu in the header (same groups as the Articles page)
+site.articleTopics = [...topicGroups([...guides, ...posts.map(p => ({ ...p, series: p.series ?? 'Blog' }))])].map(([name, list]) => ({ name, href: `/articles/#${slugify(name)}`, n: list.length }));
 
 const lastCheck = all.reduce((m, g) => (g.lastChecked > m ? g.lastChecked : m), '');
 const totalCodes = views.reduce((n, v) => n + v.live.length, 0);
@@ -367,7 +369,7 @@ for (const [key, sec] of Object.entries(SECTIONS)) {
           '@context': 'https://schema.org', '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
-            { '@type': 'ListItem', position: 2, name: sec.name, item: `${site.url}/${key}/` },
+            { '@type': 'ListItem', position: 2, name: 'Articles', item: `${site.url}/articles/` },
             { '@type': 'ListItem', position: 3, name: gd.short ?? gd.title, item: url },
           ],
         },
@@ -384,34 +386,23 @@ for (const [key, sec] of Object.entries(SECTIONS)) {
     pages.push({ path: gd.path, lastmod: new Date(gd.updated).toISOString() });
   }
 }
-if (guides.length) {
-  write('guides/index.html', layout({
-    site, assets, path: '/guides/',
-    title: `Roblox Codes Guides - ${site.siteName}`,
-    description: clip(`Guides to Roblox game codes: how to redeem them on every device, why codes fail and how to avoid scams.`, 155),
+if (guides.length || posts.length) {
+  // guides and blog posts on one page, grouped by series; the old /guides/ and
+  // /blog/ index URLs redirect here (vercel.json)
+  const all = [...guides, ...posts.map(p => ({ ...p, series: p.series ?? 'Blog' }))];
+  write('articles/index.html', layout({
+    site, assets, path: '/articles/',
+    title: `Roblox Guides, News and Devlogs - ${site.siteName}`,
+    description: clip(`Roblox game guides, Roblox Studio tutorials, codes help, game news and devlogs by ${AUTHOR.name}, all from my own playing and testing.`, 155),
     jsonld: [{
-      '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Roblox codes guides', url: site.url + '/guides/',
-      hasPart: guides.map(gd => ({ '@type': 'Article', headline: gd.title, url: site.url + gd.path })),
-    }],
-    nav: 'guides',
-    body: guidesIndexBody({ site, guides }),
-  }));
-  pages.push({ path: '/guides/', lastmod: new Date(guides.map(g => g.updated).sort().pop()).toISOString() });
-}
-if (posts.length) {
-  write('blog/index.html', layout({
-    site, assets, path: '/blog/',
-    title: `Blog: Devlogs and Roblox Stories - ${site.siteName}`,
-    description: clip(`${AUTHOR.name}'s blog: devlogs about making the Roblox game +1 Nose to Escape, and stories from years of making Roblox and BedWars videos.`, 155),
-    jsonld: [{
-      '@context': 'https://schema.org', '@type': 'Blog', name: `${site.siteName} blog`, url: site.url + '/blog/',
+      '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${site.siteName} articles`, url: site.url + '/articles/',
       author: PERSON,
-      blogPost: posts.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: site.url + p.path, datePublished: p.published })),
+      hasPart: all.map(a => ({ '@type': a.section === 'blog' ? 'BlogPosting' : 'Article', headline: a.title, url: site.url + a.path, datePublished: a.published })),
     }],
-    nav: 'blog',
-    body: blogIndexBody({ site, posts }),
+    nav: 'articles',
+    body: articlesIndexBody({ site, articles: all }),
   }));
-  pages.push({ path: '/blog/', lastmod: new Date(posts.map(g => g.updated).sort().pop()).toISOString() });
+  pages.push({ path: '/articles/', lastmod: new Date(all.map(g => g.updated).sort().pop()).toISOString() });
 }
 
 // ---------------------------------------------------------------- code updates

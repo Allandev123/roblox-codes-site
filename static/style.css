@@ -672,3 +672,25 @@ main.wrap:has(.tool-head) { max-width: 1160px; }
 /* home: filter box at the top of All games */
 .games-filter { margin: 0 0 16px; }
 .games-filter input { height: 48px; }
+.series-jump ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.series-jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+.series-jump a:hover { border-color: var(--accent); }
+.series-jump span { color: var(--muted); font-size: .85rem; }
+/* Articles menu in the header */
+.drop { position: relative; }
+.drop summary { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 8px; color: var(--muted); cursor: pointer; list-style: none; white-space: nowrap; }
+.drop summary::-webkit-details-marker { display: none; }
+.drop summary:hover, .drop summary.on, .drop[open] summary { color: var(--ink); }
+.drop .caret { transition: transform .15s; }
+.drop[open] .caret { transform: rotate(180deg); }
+.drop-menu { position: absolute; top: 100%; left: -8px; z-index: 30; display: flex; flex-direction: column; min-width: 240px; padding: 8px; background: var(--raised); border: 1px solid var(--rule); border-radius: var(--r); box-shadow: 0 12px 28px rgba(0,0,0,.18); }
+.nav .drop-menu a { justify-content: space-between; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 8px; color: var(--ink); }
+.nav .drop-menu a:hover { background: var(--tint); }
+.nav .drop-menu a.drop-all { font-weight: 700; }
+.drop-menu a span { color: var(--muted); font-size: .85rem; }
+.drop-label { margin: 8px 10px 2px; padding-top: 8px; border-top: 1px solid var(--rule); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 719px) {
+  .drop summary { min-height: 48px; padding: 0 4px; font-size: 1.08rem; font-weight: 700; color: var(--ink); border-bottom: 1px solid var(--rule); justify-content: space-between; }
+  .drop-menu { position: static; min-width: 0; padding: 4px 0 8px 12px; background: none; border: 0; box-shadow: none; }
+  .nav .drop-menu a { min-height: 44px; font-size: 1rem; font-weight: 600; border-bottom: 0; }
+}
