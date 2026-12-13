@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-12-10T18:00:07.695Z",
-      "lastSeen": "2026-12-12T18:01:09.944Z",
+      "lastSeen": "2026-12-13T07:31:04.348Z",
       "source": "description",
       "approved": false,
       "context": "Christmas Bonus code: GYMXMAS [Claim to receive 3x FREE Event Wheel Spins!]"
@@ -42,17 +42,17 @@
     }
   ],
   "stats": {
-    "playing": 8656,
-    "visits": 754389228,
-    "favorites": 7359933,
+    "playing": 7403,
+    "visits": 754793737,
+    "favorites": 7364303,
     "updated": "2026-12-10T18:45:55.282Z",
     "created": "2024-08-20T06:12:32.837Z",
     "maxPlayers": 18,
-    "upVotes": 262022,
-    "downVotes": 21505
+    "upVotes": 262114,
+    "downVotes": 21514
   },
   "added": "2026-09-29T16:13:35.455Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-10-22T17:06:44.312Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

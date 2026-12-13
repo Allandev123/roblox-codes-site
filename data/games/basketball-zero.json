@@ -1,7 +1,7 @@
 {
   "slug": "basketball-zero",
   "name": "Basketball: Zero",
-  "robloxName": "[🎄WINTER PASS] Basketball: Zero",
+  "robloxName": "[🎄SEASON] Basketball: Zero",
   "placeId": 130739873848552,
   "universeId": 7028566528,
   "gameUrl": "https://www.roblox.com/games/130739873848552/Basketball-Zero",
@@ -128,17 +128,17 @@
     }
   ],
   "stats": {
-    "playing": 12872,
-    "visits": 1185350808,
-    "favorites": 2290049,
-    "updated": "2026-12-12T17:28:03.823Z",
+    "playing": 3879,
+    "visits": 1185737142,
+    "favorites": 2290389,
+    "updated": "2026-12-12T19:23:11.944Z",
     "created": "2025-01-03T14:36:41.333Z",
     "maxPlayers": 10,
-    "upVotes": 7210108,
-    "downVotes": 127511
+    "upVotes": 7210744,
+    "downVotes": 127542
   },
   "added": "2026-09-29T18:35:34.818Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-09-29T18:35:26.812Z",
   "faq": [
     {

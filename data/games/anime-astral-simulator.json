@@ -1,7 +1,7 @@
 {
   "slug": "anime-astral-simulator",
   "name": "Anime Astral Simulator",
-  "robloxName": "[ELBAF] Anime Astral Simulator",
+  "robloxName": "[AINCRAD] Anime Astral Simulator",
   "placeId": 102072869879193,
   "universeId": 10502841145,
   "gameUrl": "https://www.roblox.com/games/102072869879193/Anime-Astral-Simulator",
@@ -25,7 +25,7 @@
       "reward": "Free boosts",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:17.066Z",
-      "lastSeen": "2026-12-12T18:01:09.944Z",
+      "lastSeen": "2026-12-13T07:31:04.348Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 1855,
-    "visits": 131954796,
-    "favorites": 142668,
-    "updated": "2026-12-08T20:18:18.009Z",
+    "playing": 2303,
+    "visits": 132039657,
+    "favorites": 142705,
+    "updated": "2026-12-12T20:37:41.798Z",
     "created": "2026-07-14T15:26:28.559Z",
     "maxPlayers": 10,
-    "upVotes": 41403,
-    "downVotes": 1549
+    "upVotes": 41411,
+    "downVotes": 1550
   },
   "added": "2026-09-29T16:13:17.066Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

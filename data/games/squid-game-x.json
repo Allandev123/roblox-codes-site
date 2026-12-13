@@ -25,7 +25,7 @@
       "reward": "Coins",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:15.443Z",
-      "lastSeen": "2026-12-12T18:01:09.944Z",
+      "lastSeen": "2026-12-13T07:31:04.348Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -33,17 +33,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 22705,
-    "visits": 2443321384,
-    "favorites": 2055460,
+    "playing": 16630,
+    "visits": 2445056264,
+    "favorites": 2057028,
     "updated": "2026-12-09T18:36:07.509Z",
     "created": "2021-09-24T23:38:34.723Z",
     "maxPlayers": 80,
-    "upVotes": 1645428,
-    "downVotes": 110903
+    "upVotes": 1646530,
+    "downVotes": 110984
   },
   "added": "2026-09-29T16:13:15.443Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

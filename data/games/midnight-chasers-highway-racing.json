@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-12-05T17:55:40.747Z",
-      "lastSeen": "2026-12-12T18:01:09.944Z",
+      "lastSeen": "2026-12-13T07:31:04.348Z",
       "source": "description",
       "approved": false,
       "context": "Current Code: \"ThanksFor1M01\""
@@ -50,17 +50,17 @@
     }
   ],
   "stats": {
-    "playing": 2627,
-    "visits": 329230896,
-    "favorites": 6843411,
+    "playing": 2312,
+    "visits": 329347044,
+    "favorites": 6845680,
     "updated": "2026-12-05T17:06:00.817Z",
     "created": "2023-06-21T21:07:05.223Z",
     "maxPlayers": 14,
-    "upVotes": 1013691,
-    "downVotes": 25569
+    "upVotes": 1013921,
+    "downVotes": 25576
   },
   "added": "2026-09-29T16:13:42.003Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-11-07T17:43:41.013Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

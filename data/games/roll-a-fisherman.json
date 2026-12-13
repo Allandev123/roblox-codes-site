@@ -25,7 +25,7 @@
       "reward": "3 spins",
       "status": "active",
       "firstSeen": "2026-12-07T00:09:46.040Z",
-      "lastSeen": "2026-12-12T18:01:09.944Z",
+      "lastSeen": "2026-12-13T07:31:04.348Z",
       "source": "description",
       "approved": false,
       "context": "Use code BIGHAUL for 3 spins!"
@@ -98,17 +98,17 @@
     }
   ],
   "stats": {
-    "playing": 67,
-    "visits": 16869978,
-    "favorites": 448099,
+    "playing": 72,
+    "visits": 16872477,
+    "favorites": 448048,
     "updated": "2026-12-12T16:09:09.04Z",
     "created": "2026-08-05T14:47:20.106Z",
     "maxPlayers": 6,
-    "upVotes": 103758,
-    "downVotes": 1941
+    "upVotes": 103759,
+    "downVotes": 1942
   },
   "added": "2026-09-29T16:13:32.278Z",
-  "lastChecked": "2026-12-12T18:01:09.944Z",
+  "lastChecked": "2026-12-13T07:31:04.348Z",
   "lastChanged": "2026-11-23T21:29:10.890Z",
   "faq": [
     {
