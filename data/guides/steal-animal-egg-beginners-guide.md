@@ -14,7 +14,6 @@ games: steal-animal-egg
 ---
 Steal Animal Egg is a new animal tycoon from Sillytung Studios (it came out in September 2026). I played my first few minutes and recorded it, so everything below is what actually happened, with screenshots from that run.
 
-Want the free cash first? The [Steal Animal Egg codes](/steal-animal-egg-codes/) page has every working code.
 
 ## Redeem the code first
 
@@ -77,4 +76,4 @@ Keep stealing eggs, hatching them and upgrading the pen. Bigger animals have big
 - **Start with the Duck Pond.** It's close to spawn and a good place to learn the steal and run.
 - **Don't panic on RUN!!** Keep moving towards your pen. Only use Drop if you really can't escape.
 - **Check the Index.** The Index button on the left shows every animal you can collect and has rewards to claim.
-- **Come back after updates.** New codes usually come with updates. I add them to the [codes page](/steal-animal-egg-codes/) as soon as I've tested them.
+- **Come back after updates.** New codes usually come with updates, and the developers post them in the game's description.

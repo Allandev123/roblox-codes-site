@@ -250,4 +250,4 @@ The kit works, but if you put it in a real game, these are worth fixing:
 | No name color or tick, just text with tags | Turn on RichText on the TextLabel in the template |
 | The send panel is missing | Only players in ALLOWED_IDS get it |
 
-Want more Roblox content? See [all the Roblox games with working codes](/#games).
+Want more? See [all my Roblox guides](/articles/).

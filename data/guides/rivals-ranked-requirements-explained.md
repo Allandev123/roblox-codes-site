@@ -142,6 +142,6 @@ I've reached Nightmare in BedWars Ranked, and in 2026 I started making RIVALS vi
 
 In [my other March 2026 Rivals video](https://www.youtube.com/watch?v=h2nPTqlMyYo) a viewer with a 91% win rate challenged me to a first to 5, and I lost. I also fell off the Chess map in that one, because I didn't know you could.
 
-For free rewards while you level up, check the [RIVALS codes](/rivals-codes/) page.
+For free rewards while you level up, redeem the codes the developers post in the game's description.
 
 This guide covers Season 3 up to Update 23. If something's different in your game, [let me know](/contact/).

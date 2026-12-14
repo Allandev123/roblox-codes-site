@@ -23,7 +23,7 @@ What the game does have is free stuff without codes:
 - **Joining the Cool Game Only group** gives you an exclusive emote, according to the game page.
 - **Events:** there's a world event every 20 minutes. When I played, an "Admin Abuse" event was running with **x2 money** and a **Luck Up** boost for 5 more days.
 
-If codes get added in an update, I'll add them here and make a codes page for the game.
+If codes get added in an update, the developers will post them in the game's description.
 
 ## How the game works
 
@@ -72,4 +72,4 @@ The sign in front of my house shows your name and your viewer count, so other pl
 
 [Play Be The Biggest Streamer on Roblox](https://www.roblox.com/games/87324870231331/Be-The-Biggest-Streamer)
 
-Looking for games that do have codes? See [all the Roblox games with working codes](/#games).
+Want more? See [all my Roblox guides](/articles/).

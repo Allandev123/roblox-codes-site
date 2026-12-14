@@ -120,6 +120,5 @@ For 2026, nothing was confirmed as of September 30. The Evade wiki lists "Hallow
 
 All three games warn about flashing lights, loud sounds or both in their Roblox descriptions. DOORS also recommends headphones and max graphics.
 
-Each game has its own codes page here too: [DOORS codes](/doors-codes/), [Dandy's World codes](/dandys-world-codes/) and [Evade codes](/evade-codes/).
 
 If something in this post is wrong or out of date, [let me know](/contact/) and I'll fix it.

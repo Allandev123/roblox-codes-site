@@ -44,11 +44,11 @@ Two new masteries were added: **Stellarwave Melody** and **Rod of the Singularit
 
 ## The update code
 
-The update came with the code **VroomVroom**, which needed level 25 and gave 1,000 C$, a Pancaked Flimsy Rod skin, Instant Catchers, Luminous Larva and a Hunt Totem. It was only meant to last until September 27 and **no longer works**. The codes that still work are on the [Fisch codes page](/fisch-codes/).
+The update came with the code **VroomVroom**, which needed level 25 and gave 1,000 C$, a Pancaked Flimsy Rod skin, Instant Catchers, Luminous Larva and a Hunt Totem. It was only meant to last until September 27 and **no longer works**.
 
 ## Coming next: Fisch turns 2
 
-Fisch's second birthday is **October 5**, and the official Fisch account has confirmed a limited 2nd Anniversary event. Anniversary updates usually bring new codes, so check the [Fisch codes page](/fisch-codes/) once it's out.
+Fisch's second birthday is **October 5**, and the official Fisch account has confirmed a limited 2nd Anniversary event. Anniversary updates usually bring new codes, so check the game's description once it's out.
 
 > **[ALLAN]** After October 5: one or two lines on what the anniversary event added, or delete this box.
 

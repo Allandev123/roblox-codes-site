@@ -84,4 +84,4 @@ Paste your backup copies of the original files back into **KeyboardMouse** and r
 
 **Does it work in Rivals and other shooters?** It changes the Roblox cursor everywhere, but games like RIVALS draw their own crosshair when you aim, so you'll mostly notice it in games that use the normal cursor, like BedWars.
 
-Looking for free stuff too? Check the [Rivals codes](/rivals-codes/) and all the [games with working codes](/#games).
+Playing RIVALS? My [RIVALS settings and crosshair guide](/guides/rivals-settings-and-crosshair/) has the exact setup I use.

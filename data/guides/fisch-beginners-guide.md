@@ -14,7 +14,6 @@ onGamePages: true
 ---
 Fisch looks simple: cast, wait, reel. But new players lose a lot of time on things that don't matter, like perfect casts, and skip the things that do, like Angler quests. This guide covers what to do in your first hours, checked against the official Fisch wiki as of the Boat Racing update (September 2026).
 
-Want free stuff first? The [Fisch codes](/fisch-codes/) page has every working code and where to type it.
 
 ## How fishing works
 
@@ -72,7 +71,7 @@ There's no fixed level to move on. A good rule is to leave an island once you've
 ## Quick start checklist
 
 - Do Pierre's tutorial and fish to level 5 with the Flimsy Rod.
-- Redeem the [Fisch codes](/fisch-codes/) for free C$, bait and bobbers.
+- Redeem the game's codes for free C$, bait and bobbers. The developers post them in the game's description and Discord.
 - Do Angler quests on repeat for money.
 - Save for the Carbon Rod (2,000 C$).
 - Buy the Rowboat and GPS, then head to Roslit Bay.

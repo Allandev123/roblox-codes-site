@@ -1,8 +1,7 @@
 name: Scrape codes
 
 on:
-  schedule:
-    - cron: '17 */3 * * *'   # every 3 hours
+  # The every-3-hours schedule is off: the site is guides only now ("codes": false in data/settings.json).
   workflow_dispatch:
 
 permissions:

@@ -82,7 +82,7 @@ The Medkit might look like an easy first buy, but it's a Prime item that costs 3
 
 You can earn every weapon on this page with free Keys. They come from daily tasks, Bonus Tasks like Win 12 Duels, weapon and map contracts, codes and the Daily Login Rewards in the Shop. Since Update 22, some Bonus Tasks can only be done three times a day.
 
-My [Keys guide](/guides/rivals-how-to-get-keys/) covers each one, and the [RIVALS codes page](/rivals-codes/) lists the codes that work right now.
+My [Keys guide](/guides/rivals-how-to-get-keys/) covers each one.
 
 ## The Wildcat after its buff
 

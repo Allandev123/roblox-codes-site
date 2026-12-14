@@ -186,6 +186,46 @@ ${HOME_FAQ(site, views.length).map((f, i) => `    <details class="faq"${i === 0 
 </section>`;
 }
 
+// The home page once the site is guides only (settings.json "codes": false):
+// every article, newest first, with the topics and the author beside them.
+export function guidesHomeBody({ site, articles }) {
+  const a = site.author;
+  const feed = [...articles].sort((x, y) => y.published.localeCompare(x.published));
+  const groups = topicGroups(articles);
+  return `<section class="hub-head">
+  <h1>Roblox Guides</h1>
+  <p class="sub">Game guides, Roblox Studio tutorials and devlogs from ${esc(a.name)}, a Roblox player since ${esc(a.robloxSince)}. Everything here comes from my own playing, testing and building.</p>
+</section>
+
+<nav class="series-jump sec" aria-label="Topics"><ul>${[...groups].map(([name, list]) => `<li><a href="/articles/#${slugify(name)}">${esc(name)} <span>${list.length}</span></a></li>`).join('')}</ul></nav>
+
+<div class="mag">
+  <section class="mag-main" aria-labelledby="latest-h">
+    <div class="sec-head"><h2 id="latest-h">Latest</h2><a class="aside" href="/articles/">All ${feed.length} articles</a></div>
+    <ul class="posts">
+${feed.slice(0, 16).map((art, i) => postRow({
+    href: art.path, img: art.cover, kicker: art.series ?? (art.section === 'blog' ? 'Blog' : 'Guide'), title: art.title, text: art.summary,
+    meta: `${esc(a.name)} · ${dateShort(art.published)} · ${art.minutes} min read`, lazy: i > 1, prio: i === 0,
+  })).join('\n')}
+    </ul>
+  </section>
+  <aside class="mag-side" aria-label="More">
+${[...groups].map(([name, list]) => `    <section class="side-box" aria-label="${esc(name)}">
+      <h2>${esc(name)}</h2>
+      <ul class="side-list">
+${list.slice(0, 5).map(gd => `        <li><a href="${gd.path}"><b>${esc(gd.short ?? gd.title)}</b><span>${gd.minutes} min read</span></a></li>`).join('\n')}
+      </ul>
+      ${list.length > 5 ? `<a class="side-more" href="/articles/#${slugify(name)}">All ${list.length}</a>` : ''}
+    </section>`).join('\n')}
+  </aside>
+</div>
+
+<section id="how" class="sec run-by">
+  <img src="/img/${esc(a.image)}" alt="${esc(a.name)}" width="56" height="56" loading="lazy">
+  <p>Written by <a href="/author/${esc(a.slug)}/">${esc(a.name)}</a>, a Roblox YouTuber with ${esc(a.youtubeSubscribers)} subscribers who's also making a game, <a href="/blog/how-plus-1-nose-to-escape-started/">+1 Nose to Escape</a>. The screenshots are mine unless a caption says otherwise.</p>
+</section>`;
+}
+
 // ---------------------------------------------------------------- game
 
 function codeRow(c, isNew) {
@@ -352,7 +392,15 @@ export const staticBody = (h1, html) => `<article class="prose"><h1>${esc(h1)}</
 ${html}
 </article>`;
 
-export function notFoundBody(views) {
+export function notFoundBody(views, articles = []) {
+  if (!views.length) return `<h1>That page isn't here</h1>
+<p class="dek">The link may be old or wrong. Here are the newest articles instead.</p>
+<section class="sec" aria-label="Newest articles">
+  <ul class="cards">
+${[...articles].sort((x, y) => y.published.localeCompare(x.published)).slice(0, 6).map(art => articleCard(art)).join('\n')}
+  </ul>
+  <a class="more-link" href="/articles/">See all ${articles.length} articles</a>
+</section>`;
   const popular = [...views].sort((a, b) => (b.g.stats?.playing ?? 0) - (a.g.stats?.playing ?? 0)).slice(0, 6);
   return `<h1>That page isn't here</h1>
 <p class="dek">The game may have been renamed, or the link is wrong. Search for it:</p>
@@ -382,7 +430,7 @@ export function authorBody({ site, views }) {
     </div>
   </header>
   <p>Hi, I'm ${esc(a.firstName)}. I've played Roblox since ${esc(a.robloxSince)}, when my favourite game was Lumber Tycoon 2. In 2018 I started my YouTube channel, <a href="${esc(a.youtube)}" rel="me noopener">${esc(a.name)}</a>, which now has ${esc(a.youtubeSubscribers)} subscribers and more than ${Math.floor(a.youtubeVideos / 10) * 10} videos. Most of them are about BedWars (ranked from Bronze to Nightmare and #26 on the leaderboard, kit guides and win streaks), and lately Rivals.</p>
-  <p>I started ${esc(site.siteName)} because I got tired of code lists full of dead codes. So this site does one thing: it lists the codes a game's developers are giving out right now, what each one gives, and where the code box is in that game.</p>
+  ${views.length ? `<p>I started ${esc(site.siteName)} because I got tired of code lists full of dead codes. So this site does one thing: it lists the codes a game's developers are giving out right now, what each one gives, and where the code box is in that game.</p>
 
   <h2>What I do on this site</h2>
   <ul>
@@ -390,10 +438,18 @@ export function authorBody({ site, views }) {
     <li>Write the redeem steps for each game (where its Codes button actually is) and the short guide about the game.</li>
     <li>Fix mistakes. If a code or a step is wrong, <a href="/contact/">tell me</a> and I'll correct it, usually the same day.</li>
   </ul>
-  <p>The whole process is on <a href="/how-we-check-codes/">How I check codes</a>.</p>
+  <p>The whole process is on <a href="/how-we-check-codes/">How I check codes</a>.</p>` : `<p>On ${esc(site.siteName)} I write the guides I wish I'd had: how to get good at the games I actually play, how things in Roblox Studio work, and what I learn making my own game.</p>
+
+  <h2>What I write here</h2>
+  <ul>
+    <li><strong>Game guides</strong> for games I play a lot, like BedWars and RIVALS, with my own screenshots and settings.</li>
+    <li><strong>Roblox Studio guides</strong> that go through how a system works, part by part, after I've built and tested it myself.</li>
+    <li><strong>Devlogs</strong> about +1 Nose to Escape, the game I'm making.</li>
+  </ul>
+  <p>If something in a guide is wrong or out of date, <a href="/contact/">tell me</a> and I'll fix it.</p>`}
 
   <h2>The game I'm making</h2>
-  <p>I'm also building my own Roblox game, <a href="/blog/how-plus-1-nose-to-escape-started/">+1 Nose to Escape</a>, where you grow a Pinocchio nose and stretch it across lava. It's in testing now. I write about making it in <a href="/articles/">my articles</a>, and its codes will be on this site first.</p>
+  <p>I'm also building my own Roblox game, <a href="/blog/how-plus-1-nose-to-escape-started/">+1 Nose to Escape</a>, where you grow a Pinocchio nose and stretch it across lava. It's in testing now. I write about making it in <a href="/articles/">my articles</a>.</p>
 
   <h2>Find me elsewhere</h2>
   <ul>
@@ -403,11 +459,11 @@ export function authorBody({ site, views }) {
     <li>My Roblox group: <a href="https://www.roblox.com/communities/16078632" rel="noopener" target="_blank">Group insane</a></li>
   </ul>
 
-  <h2>Games I cover</h2>
+  ${views.length ? '<h2>Games I cover</h2>' : ''}
 </article>
-<ul class="ruled games cols">
+${views.length ? `<ul class="ruled games cols">
 ${[...views].sort(byName).map(v => gameRow(v)).join('\n')}
-</ul>`;
+</ul>` : ''}`;
 }
 
 // ---------------------------------------------------------------- code updates

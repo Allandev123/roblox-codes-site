@@ -14,7 +14,6 @@ games: build-the-pyramid
 ---
 Build the Pyramid is a co-op game from Janitors Studios: everyone in the server builds the same pyramid, one block at a time. I played a round and recorded it, so the screenshots and numbers below are from that run.
 
-Want the free stuff first? The [Build the Pyramid codes](/build-the-pyramid-codes/) page has every working code.
 
 ## Where the codes button is
 
@@ -81,4 +80,4 @@ Next to the work area there's a **gym** with weights and bars. Training there gi
 - **Spend FREECODE's 500 Coins on Bulk Pickup and Bulk Place.** More blocks per trip means more Coins per trip.
 - **Keep an eye on the top bar.** It shows how close the server is to finishing the pyramid, and finishing one bumps your Pyramids count.
 - **Train between trips** if you're waiting for blocks or other players.
-- **Check back after updates.** New codes have come with updates and bug fixes. I add them to the [codes page](/build-the-pyramid-codes/) when I've checked them.
+- **Check back after updates.** New codes have come with updates and bug fixes, and the developers post them in the game's description.

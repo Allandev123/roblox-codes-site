@@ -8,7 +8,7 @@ const host = site => esc(site.url.replace(/^https?:\/\//, ''));
 const operator = site => esc(site.operator?.name || `${site.author.name}, the owner of ${site.siteName}`);
 
 export const about = site => `
-<p>Hi, I'm ${esc(site.author.firstName)}, ${authorLink(site)} on YouTube and Roblox. I run ${esc(site.siteName)} on my own. It lists working codes for Roblox games. Just the codes each game's developers have released, what they give, and where to type them.</p>
+<p>Hi, I'm ${esc(site.author.firstName)}, ${authorLink(site)} on YouTube and Roblox. I run ${esc(site.siteName)} on my own. It's where I write Roblox guides: game guides for the games I play, Roblox Studio tutorials, and devlogs about the game I'm making.</p>
 
 <h2>Who I am</h2>
 <p>I've played Roblox since ${esc(site.author.robloxSince)}. My favourite back then was Lumber Tycoon 2, and I've loved Roblox ever since. In 2018 I started my <a href="${esc(site.author.youtube)}" rel="noopener" target="_blank">YouTube channel</a>. Most of my videos ended up being about BedWars, and lately Rivals too. In BedWars ranked I climbed from Bronze to Nightmare, the top rank, in about a week and reached #26 on the leaderboard. This is a one-person site, not a company. More about me on my <a href="/author/${esc(site.author.slug)}/">author page</a>.</p>
@@ -16,30 +16,23 @@ export const about = site => `
 <figure class="shot"><img src="/img/guides/roblox-20-bedwars-nightmare.webp" alt="My BedWars stats: Nightmare rank, #26 on the leaderboard" width="760" height="777" loading="lazy" decoding="async"><figcaption>My BedWars ranked stats: Nightmare, #26 on the leaderboard. My screenshot.</figcaption></figure>
 
 <h2>Why I made this site</h2>
-<p>One thing always annoyed me: how hard it was to find Roblox codes that actually worked, or a quick guide that was easy to read. Too many code lists are full of dead codes, and too many guides take forever to get to the point. So I built this site for exactly that: working codes, short readable guides, and updates on what's new in the games people play.</p>
+<p>Too many Roblox guides take forever to get to the point, or are clearly written by someone who never played the game. I wanted guides that are short, easy to read and come from actually playing. This site started as a codes site, but the part people (and I) cared about most was the guides, so that's what it is now.</p>
 
-<h2>How codes get here</h2>
+<h2>How the guides are written</h2>
 <ul>
-  <li><strong>A program reads each game's Roblox page every 3 hours.</strong> Most developers post their codes in the game's description, so new codes usually reach this site the same day.</li>
-  <li><strong>I approve every new code by hand.</strong> The program never publishes a code on its own. I read the developer's post, make sure it's really a code and not just a word in the description, and write down the reward.</li>
-  <li><strong>Expired means "no longer listed".</strong> When a game stops listing a code, it moves to that page's expired list, and from now on the list shows the date it went. I say "no longer listed by the game" because that's what I can see; I don't claim to have tested every code on every account.</li>
-  <li><strong>Codes from Discord or X</strong> are added by hand, and each game page says where that game posts its codes.</li>
+  <li><strong>From my own playing and building.</strong> Game guides are about games I've put real time into, like BedWars and RIVALS. Roblox Studio guides are about systems I've built and tested myself in Studio.</li>
+  <li><strong>My own screenshots.</strong> Pictures marked "my screenshot" were taken by me. When a picture or a piece of code comes from someone else, the guide says who made it and links to them.</li>
+  <li><strong>Checked and kept up to date.</strong> AI tools help me research and tidy up drafts, but I check and edit everything before it goes up, and fix a guide when a game update changes something.</li>
 </ul>
-<p>The full process, step by step, is on <a href="/how-we-check-codes/">How I check codes</a>.</p>
-
-<h2>How the pages are written</h2>
-<p>Every game page says where that game's code box actually is, what each code gives, and a little about the game. I research each game from its Roblox page and the developers' own posts. AI tools help me research and draft; I check and edit every page before it goes up, and fix it when a game moves its menus. When I've checked a game's redeem steps in-game myself, the page says so with the date.</p>
-<p>The beginner tips on each game page come from the game's official description and the developers' posts, not from me playing every game. My guides, blog posts and screenshots are different: those come from my own games, and the screenshots are marked "my screenshot".</p>
-<p>I'd rather cover fewer games properly than hundreds badly, so a game only gets a page once it has working codes.</p>
 
 <h2>How the site pays for itself</h2>
-<p>The site is free. It may show ads, and they never go above the codes or right next to a Copy button. Ads here are set to be suitable for young players (no personalised ads).</p>
+<p>The site is free. It may show ads, which are set to be suitable for young players (no personalised ads).</p>
 
 <h2>Not affiliated with Roblox</h2>
 <p>${esc(site.siteName)} is an independent fan site. It is not affiliated with, endorsed by or sponsored by Roblox Corporation or any game developer. Game names and artwork belong to their owners.</p>
 
 <h2>Spotted a mistake?</h2>
-<p>If a code is wrong, a reward is missing, or there's a game you want covered, <a href="/contact/">tell me</a>. I usually fix it the same day.</p>
+<p>If something in a guide is wrong or out of date, or there's a guide you'd like to see, <a href="/contact/">tell me</a>. I usually fix it the same day.</p>
 `;
 
 export const method = site => `
@@ -79,16 +72,15 @@ export const method = site => `
 `;
 
 export const contact = site => `
-<p>Found a code that doesn't work, a missing reward, or a game you want me to cover? Email me:</p>
+<p>Found a mistake in a guide, or want a guide about something? Email me:</p>
 <p><a class="btn" href="mailto:${esc(site.contactEmail)}">${esc(site.contactEmail)}</a></p>
 <p>I usually reply within 2 to 3 days.</p>
 <h2>Helpful things to include</h2>
 <ul>
-  <li>The game name and the code you tried.</li>
-  <li>What happened: an error message, or no reward.</li>
-  <li>For a new game: its Roblox link.</li>
+  <li>The link to the guide and what's wrong or out of date.</li>
+  <li>For a guide idea: the game or Studio topic, and what you're stuck on.</li>
 </ul>
-<p>You can also find me on <a href="${esc(site.author.youtube)}" rel="noopener" target="_blank">YouTube</a>${site.author.discord ? ` and in <a href="${esc(site.author.discord)}" rel="noopener" target="_blank">my Discord server</a>` : ''}, but email is the fastest way to get a code fixed.</p>
+<p>You can also find me on <a href="${esc(site.author.youtube)}" rel="noopener" target="_blank">YouTube</a>${site.author.discord ? ` and in <a href="${esc(site.author.discord)}" rel="noopener" target="_blank">my Discord server</a>` : ''}, but email is the fastest way to reach me.</p>
 <p>I read every message. I can't help with account problems, lost items or purchases. Those go to <a href="https://www.roblox.com/support" rel="noopener" target="_blank">Roblox Support</a> or the game's developers.</p>
 `;
 
@@ -126,8 +118,8 @@ ${ga ? `<h2>Analytics</h2>
 <tbody>
 <tr><td><code>theme</code></td><td>Remembers light or dark mode</td><td>Necessary (local storage)</td><td>Until you clear it</td></tr>
 <tr><td><code>consent</code></td><td>Remembers your cookie choice</td><td>Necessary (local storage)</td><td>Until you clear it</td></tr>
-<tr><td><code>rbx:games</code></td><td>Your "Recently viewed" games and their "new" tags</td><td>Necessary (local storage)</td><td>Until you clear it</td></tr>
-${ga ? `<tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Google Analytics: counts visits and pages, only if you allow analytics</td><td>Analytics (cookie)</td><td>Up to 2 years</td></tr>
+${site.codes !== false ? `<tr><td><code>rbx:games</code></td><td>Your "Recently viewed" games and their "new" tags</td><td>Necessary (local storage)</td><td>Until you clear it</td></tr>
+` : ''}${ga ? `<tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Google Analytics: counts visits and pages, only if you allow analytics</td><td>Analytics (cookie)</td><td>Up to 2 years</td></tr>
 ` : ''}</tbody>
 </table></div>
 ${site.vercelAnalytics ? '<p>Vercel Web Analytics, which counts page views, uses no cookies and stores nothing on your device.</p>' : ''}
@@ -149,22 +141,25 @@ ${site.vercelAnalytics ? '<p>Vercel Web Analytics, which counts page views, uses
 
 export const disclaimer = (site, updated) => `
 <p><em>Last updated: ${esc(updated)}</em></p>
-<p>${esc(site.siteName)} is a free fan site about Roblox game codes. Please read this before relying on anything here.</p>
+<p>${esc(site.siteName)} is a free fan site with Roblox guides. Please read this before relying on anything here.</p>
 
 <h2>Not affiliated with Roblox</h2>
 <p>${esc(site.siteName)} is independent. It is not made by, affiliated with, endorsed by or sponsored by Roblox Corporation or any game developer. Roblox, the Roblox logo and the names of Roblox games are trademarks of their owners.</p>
 
-<h2>Codes can stop working at any time</h2>
-<p>Every code on this site comes from the game's developers, who decide when it starts, what it gives and when it ends. I check the games' own pages every few hours and recheck codes posted elsewhere by hand, but a code can expire between checks, be limited to new players, or only work once per account. Rewards are listed as the developers describe them. Nothing here is a promise that a code will work for you.</p>
+<h2>Games change</h2>
+<p>Roblox games update often. A guide shows how a game worked when I wrote or last updated it, and the date is on every guide. Developers can change items, prices, ranks and menus at any time, so a guide can fall behind until I update it.</p>
+
+<h2>Roblox Studio code</h2>
+<p>Code in the Roblox Studio guides is shared so you can learn from it and use it in your own games. Test it in your own game before you rely on it. When the code was made by someone else, the guide credits them and links to the original.</p>
 
 <h2>Game names and pictures</h2>
-<p>Game icons, thumbnails and names belong to their creators and are shown only to identify which game a page is about. Screenshots marked "my screenshot" were taken by me while playing. Guides and devlogs about +1 Nose to Escape are about my own game.</p>
+<p>Game icons, thumbnails and names belong to their creators and are shown only to identify which game a guide is about. Screenshots marked "my screenshot" were taken by me while playing. Guides and devlogs about +1 Nose to Escape are about my own game.</p>
 
 <h2>How the pages are written</h2>
 <p>I write and check the pages myself, and use AI tools to help with research and drafts. Everything is edited by me before it's published. If you spot a mistake, <a href="/contact/">tell me</a> and I'll fix it.</p>
 
 <h2>Ads and links</h2>
-<p>The site may show ads to pay for itself. I don't use affiliate links and nobody pays to have a game or code listed. Links to other sites, like a game's Roblox page or a developer's Discord, go to places I don't control.</p>
+<p>The site may show ads to pay for itself. I don't use affiliate links and nobody pays to have a game written about. Links to other sites, like a game's Roblox page or the Creator Store, go to places I don't control.</p>
 
 <h2>Copyright and removal requests</h2>
 <p>If you own a game, picture or text on this site and want it changed or removed, email <a href="mailto:${esc(site.contactEmail)}">${esc(site.contactEmail)}</a> with the page link and what you'd like changed. I reply quickly and remove content that shouldn't be here.</p>
@@ -175,19 +170,19 @@ export const terms = (site, updated) => `
 <p>By using ${esc(site.siteName)} (${host(site)}) you agree to these terms. They're short because the site is simple.</p>
 
 <h2>What the site is</h2>
-<p>A free fan site that lists codes Roblox game developers have released, with instructions for redeeming them. It is not affiliated with, endorsed by or sponsored by Roblox Corporation or any game developer.</p>
+<p>A free fan site with Roblox game guides, Roblox Studio tutorials and devlogs. It is not affiliated with, endorsed by or sponsored by Roblox Corporation or any game developer.</p>
 
-<h2>No guarantee a code works</h2>
-<p>Codes are created and controlled by each game's developers, who can change or end them at any time, limit them to new players, or cap how many times they can be used. I check the games' pages often and move codes they stop listing to the expired list, but I can't guarantee any code will work for you. Rewards are described as the developer or game states them and may change.</p>
+<h2>No guarantee</h2>
+<p>Guides describe games as they were when written or last updated. Games change, so I can't guarantee a guide still matches the game, or that Roblox Studio code from a guide fits your game without changes.</p>
 
 <h2>Play safe</h2>
-<p>Game codes are only ever redeemed inside the game itself. No real code needs you to download anything or visit another website.</p>
+<p>Never share your Roblox login with anyone, and never download anything that promises free items. Nothing on this site will ever ask you to.</p>
 
 <h2>Trademarks and content</h2>
 <p>Roblox and game names, icons and artwork belong to their owners and are used here only to identify the games being described. The text, design and code of this site are mine; please don't copy whole pages. Linking to any page is always welcome.</p>
 
 <h2>Links to other sites</h2>
-<p>I link to Roblox game pages and developer channels. I don't control those sites and I'm not responsible for their content.</p>
+<p>I link to Roblox game pages, the Creator Store and other creators' work. I don't control those sites and I'm not responsible for their content.</p>
 
 <h2>Changes</h2>
 <p>I may update these terms; the date at the top shows the latest version. Questions: <a href="mailto:${esc(site.contactEmail)}">${esc(site.contactEmail)}</a>.</p>

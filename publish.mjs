@@ -110,7 +110,11 @@ noCanon.length ? fail('pages without a canonical', noCanon) : ok('canonical on e
 badLd.length ? fail('invalid JSON-LD', badLd) : ok('JSON-LD valid');
 noCodes.length ? fail('published game pages with zero codes', noCodes) : ok('every game page has codes');
 
-{
+if (site.codes === false) {
+  // guides only: no game page may be built at all
+  const built = fs.readdirSync(DIST).filter(d => d.endsWith('-codes'));
+  built.length ? fail('game pages built while "codes" is false', built) : ok('guides only, no game pages');
+} else {
   const games = loadGames();
   const live = games.filter(isPublished);
   const wrong = live.filter(g => !liveCodes(g).length).map(g => g.slug);

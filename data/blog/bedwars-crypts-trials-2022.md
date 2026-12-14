@@ -53,6 +53,6 @@ Crypt came back in a new form the next year. In **2023**, the Halloween event wa
 
 ## Halloween 2026
 
-BedWars runs a new Halloween event almost every October. When this year's event comes out, I'll play it and write a proper guide for it here, one you can actually follow. Until then, you can find working codes for other games on the [home page](/#games).
+BedWars runs a new Halloween event almost every October. When this year's event comes out, I'll play it and write a proper guide for it here, one you can actually follow. Until then, my [BedWars guides](/articles/) cover kits, ranked and the mistakes new players make.
 
 If you played Crypt's Trials back in 2022, you probably remember that maze.

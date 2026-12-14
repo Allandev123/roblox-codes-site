@@ -136,6 +136,6 @@ Ranked has its own rules: Third Person Mode is off, Aim Assist Strength is cappe
 
 ## Before you queue
 
-Once you're set up, grab free Keys from the [RIVALS codes](/rivals-codes/) page and read [how to get Keys](/guides/rivals-how-to-get-keys/) for the rest.
+Once you're set up, read [how to get Keys](/guides/rivals-how-to-get-keys/) for free cosmetics.
 
 Settings get renamed and moved a lot. This guide is based on Update 23 (September 2026). If something's different in your game, [let me know](/contact/).

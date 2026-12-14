@@ -51,7 +51,7 @@ Games where players control the chaos are easy to understand in a few seconds an
 
 **No, not right now.** The game page doesn't mention any codes, and there are no working codes for it as of November 6, 2026. Watch out for sites or videos listing codes for it, because they're made up.
 
-If codes are added later, they'll most likely show up in the game's description or in the Survive Your Ideas group first. I'll add a codes page here as soon as a real one shows up.
+If codes are added later, they'll most likely show up in the game's description or in the Survive Your Ideas group first.
 
 ## How to play
 
@@ -62,4 +62,4 @@ If codes are added later, they'll most likely show up in the game's description 
 
 [Play Survive Your Ideas on Roblox](https://www.roblox.com/games/77900175935766/Survive-Your-Ideas)
 
-Looking for games that do have codes? See [all the Roblox games with working codes](/#games).
+Want more? See [all my Roblox guides](/articles/).

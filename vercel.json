@@ -38,7 +38,7 @@
     },
     {
       "source": "/category/information/",
-      "destination": "/guides/",
+      "destination": "/articles/",
       "permanent": true
     },
     {
@@ -63,17 +63,17 @@
     },
     {
       "source": "/all-the-working-codes-in-roblox-rivals-and-how-to-redeem-them/",
-      "destination": "/rivals-codes/",
+      "destination": "/guides/rivals-how-to-get-keys/",
       "permanent": true
     },
     {
       "source": "/alpha-restaurant-tycoon-3-codes/",
-      "destination": "/restaurant-tycoon-3-codes/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/real-time-grow-a-garden-stock-tracker-see-whats-in-stock-now/",
-      "destination": "/grow-a-garden-codes/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "source": "/blogs/",
-      "destination": "/blog/",
+      "destination": "/articles/",
       "permanent": true
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "source": "/guides/free-robux-codes-scams/",
-      "destination": "/guides/",
+      "destination": "/articles/",
       "permanent": true
     },
     {
@@ -119,6 +119,56 @@
     {
       "source": "/devex-calculator/",
       "destination": "/tools/devex-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/how-we-check-codes/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/how-to-redeem-roblox-codes/",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/where-to-enter-roblox-codes/",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/roblox-code-not-working/",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/rivals-codes/",
+      "destination": "/guides/rivals-how-to-get-keys/",
+      "permanent": true
+    },
+    {
+      "source": "/bedwars-codes/",
+      "destination": "/guides/best-bedwars-kits-for-beginners/",
+      "permanent": true
+    },
+    {
+      "source": "/fisch-codes/",
+      "destination": "/guides/fisch-beginners-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/build-the-pyramid-codes/",
+      "destination": "/guides/build-the-pyramid-beginners-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/steal-animal-egg-codes/",
+      "destination": "/guides/steal-animal-egg-beginners-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/:game([a-z0-9-]+)-codes/",
+      "destination": "/",
       "permanent": true
     }
   ],

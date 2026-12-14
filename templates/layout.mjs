@@ -100,7 +100,7 @@ ${ads && !noindex ? adsense(site.adsense?.client) : ''}
         <a href="/about/"${cur('about')}>About</a>
         <a href="/contact/"${cur('contact')}>Contact</a>
       </div>
-      <a class="nav-search" href="/#q" aria-label="Search games and codes">${ICONS.search}</a><button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false">${ICONS.moon}${ICONS.sun}</button>
+      ${site.codes !== false ? `<a class="nav-search" href="/#q" aria-label="Search games and codes">${ICONS.search}</a>` : ''}<button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false">${ICONS.moon}${ICONS.sun}</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"></span>Menu</button>
     </nav>
   </div>
@@ -113,8 +113,8 @@ ${body}
   <div class="wrap foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img class="mark" src="/logo-64.png" alt="${esc(site.siteName)} logo" width="32" height="32" loading="lazy"><span>RBXCodes<b>HQ</b></span></a>
-      <p class="foot-tag">Working Roblox codes, checked every 3 hours</p>
-      <p>Free codes for ${site.gameCount ?? 'your favourite'} Roblox games, with where to type them and what they give. Made by <a href="/author/${esc(a.slug)}/">${esc(a.name)}</a>, a Roblox player since ${esc(a.robloxSince)}.</p>
+      <p class="foot-tag">${esc(site.tagline)}</p>
+      <p>${site.codes !== false ? `Free codes for ${site.gameCount ?? 'your favourite'} Roblox games, with where to type them and what they give.` : 'Game guides, Roblox Studio tutorials and devlogs, from my own playing and building.'} Made by <a href="/author/${esc(a.slug)}/">${esc(a.name)}</a>, a Roblox player since ${esc(a.robloxSince)}.</p>
       <p class="foot-social">
         <a href="${esc(a.youtube)}" rel="noopener" target="_blank" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.9 3z"/></svg></a>
         ${a.roblox ? `<a href="${esc(a.roblox)}" rel="noopener" target="_blank" aria-label="Roblox profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 1 1 18.8 18.8 23 23 5.2zm8.3 14.5-5-1.2 1.2-5 5 1.2z"/></svg></a>` : ''}
@@ -122,7 +122,7 @@ ${body}
         <a href="/contact/" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
       </p>
     </div>
-    <nav class="foot-col" aria-labelledby="fc-games"><h2 id="fc-games">Popular codes</h2>
+    ${site.codes !== false ? `<nav class="foot-col" aria-labelledby="fc-games"><h2 id="fc-games">Popular codes</h2>
       ${(site.footerGames ?? []).map(g => `<a href="${g.path}">${esc(g.name)} codes</a>`).join('\n      ')}
       <a href="/#games">All games</a>
     </nav>
@@ -132,11 +132,18 @@ ${body}
       <a href="/guides/roblox-code-not-working/">Code not working?</a>
       ${site.hasUpdates ? '<a href="/updates/">Code updates</a>' : ''}
       <a href="/tools/devex-calculator/">DevEx calculator</a>
+    </nav>` : `<nav class="foot-col" aria-labelledby="fc-read"><h2 id="fc-read">Guides</h2>
+      <a href="/articles/">All articles</a>
+      ${(site.articleTopics ?? []).map(t => `<a href="${t.href}">${esc(t.name)}</a>`).join('\n      ')}
     </nav>
+    <nav class="foot-col" aria-labelledby="fc-tools"><h2 id="fc-tools">Tools</h2>
+      <a href="/tools/devex-calculator/">DevEx calculator</a>
+      <a href="/tools/">All tools</a>
+    </nav>`}
     <nav class="foot-col" aria-labelledby="fc-site"><h2 id="fc-site">Site</h2>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
-      <a href="/how-we-check-codes/">How I check codes</a>
+      ${site.codes !== false ? '<a href="/how-we-check-codes/">How I check codes</a>' : ''}
       <a href="/author/${esc(a.slug)}/">About the author</a>
     </nav>
   </div>

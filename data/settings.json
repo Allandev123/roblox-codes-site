@@ -1,8 +1,8 @@
 {
   "siteName": "RBXCodesHQ",
   "url": "https://www.robloxcodeshq.com",
-  "tagline": "Working Roblox codes, checked every few hours",
-  "description": "Working Roblox game codes with rewards and redeem steps. Game pages are read every 3 hours, and codes from Discord and X are added by hand.",
+  "tagline": "Roblox guides from a player since 2015",
+  "description": "Roblox game guides, Roblox Studio tutorials and devlogs by AllanIsGreasy, written from my own playing, testing and building.",
   "contactEmail": "hello@robloxcodeshq.com",
   "analyticsId": "G-KW8J1Q4538",
   "vercelAnalytics": true,
@@ -38,5 +38,6 @@
   "operator": {
     "name": "",
     "country": "Denmark"
-  }
+  },
+  "codes": false
 }

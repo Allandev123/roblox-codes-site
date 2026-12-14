@@ -36,7 +36,7 @@ The easiest Keys in the game. Open **Shop → More → Codes** and scroll down. 
 
 RIVALS codes usually give 1 to 5 Keys each. The developers post a new **FREE** code with a number (like FREE199) every time the game hits another like milestone, and each one gives 3 Keys. There are also event and community codes.
 
-Before the code box works, the game asks you to verify: join the Nosniy Games group, follow the developers, and enter your username in the Rewards menu. The [RIVALS codes page](/rivals-codes/) has every working code and the full redeem steps with screenshots.
+Before the code box works, the game asks you to verify: join the Nosniy Games group, follow the developers, and enter your username in the Rewards menu.
 
 ### 3. Weapon contracts
 
@@ -77,7 +77,7 @@ That's a full close-range setup for about 60 Keys. Weapons that are hard to use 
 ## Quick checklist
 
 1. Like the game and claim the 3 Keys under **Shop → More → Codes**.
-2. Verify, then redeem every working [RIVALS code](/rivals-codes/).
+2. Verify, then redeem every working RIVALS code from the game's description.
 3. Play a few rounds with each free weapon to finish the first contract milestones.
 4. Do your daily and bonus tasks, and spin the Prize Wheel each week.
 5. Spend your first Keys on the Uzi, Knife or Shotgun.

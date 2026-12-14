@@ -13,7 +13,7 @@ import sharp from 'sharp';
 import { ROOT, IMAGES_DIR, loadGames, settings as loadSettings, liveCodes, draftReason } from './lib/store.mjs';
 import { ogImage } from './lib/og.mjs';
 import { layout } from './templates/layout.mjs';
-import { HOME_FAQ, homeBody, gameBody, staticBody, notFoundBody, authorBody, authorPath, articlesIndexBody, topicGroups, slugify, guideBody, updatesBody } from './templates/pages.mjs';
+import { HOME_FAQ, homeBody, guidesHomeBody, gameBody, staticBody, notFoundBody, authorBody, authorPath, articlesIndexBody, topicGroups, slugify, guideBody, updatesBody } from './templates/pages.mjs';
 import { parseFrontMatter, renderMarkdown } from './lib/markdown.mjs';
 import { about, method, contact, privacy, terms, disclaimer } from './templates/content.mjs';
 import { devexBody, DEVEX_FAQ, toolsIndexBody } from './templates/tools.mjs';
@@ -24,6 +24,9 @@ const DIST = path.join(ROOT, 'dist');
 const CACHE = path.join(ROOT, '.cache');
 const site = loadSettings();
 const NOW = Date.now();
+// "codes": false in settings.json turns the site into guides only: no game pages,
+// no code search, and the home page lists articles. Game data is still read for card pictures.
+const CODES = site.codes !== false;
 const DAY = 864e5;
 
 // empty it rather than delete it, so a shell or server sitting in dist/ can't block the build
@@ -142,8 +145,8 @@ const updateDays = (() => {
 })();
 // The Updates page is switched off for now (too few entries to be worth a page).
 site.hasUpdates = false;
-site.gameCount = views.length;
-site.footerGames = [...views].sort((a, b) => (b.g.stats?.playing ?? 0) - (a.g.stats?.playing ?? 0)).slice(0, 5).map(v => ({ path: v.path, name: v.g.name.replace(/\s*[\[(].*$/, '') }));
+site.gameCount = CODES ? views.length : 0;
+site.footerGames = !CODES ? [] : [...views].sort((a, b) => (b.g.stats?.playing ?? 0) - (a.g.stats?.playing ?? 0)).slice(0, 5).map(v => ({ path: v.path, name: v.g.name.replace(/\s*[\[(].*$/, '') }));
 
 // <title>: 60 characters at most, dropping the least useful parts first
 function gameTitle(v) {
@@ -226,7 +229,7 @@ if (fs.existsSync(GUIDE_IMAGES)) for (const f of fs.readdirSync(GUIDE_IMAGES)) {
   if (f.endsWith('.webp')) write(`img/guides/${f.replace(/\.webp$/, '-480.webp')}`, await sharp(path.join(GUIDE_IMAGES, f)).resize(480).webp({ quality: 72 }).toBuffer());
 }
 const thumbOf = new Map(views.map(v => [v.g.slug, v.thumb]));
-const livePaths = new Set(views.map(v => v.path));
+const livePaths = new Set(CODES ? views.map(v => v.path) : []);
 function loadArticles(section) {
   const dir = path.join(ROOT, 'data', section);
   return (fs.existsSync(dir) ? fs.readdirSync(dir) : [])
@@ -270,7 +273,7 @@ const lastCheck = all.reduce((m, g) => (g.lastChecked > m ? g.lastChecked : m), 
 const totalCodes = views.reduce((n, v) => n + v.live.length, 0);
 const pages = []; // { path, lastmod }
 
-for (const v of views) {
+for (const v of CODES ? views : []) {
   const g = v.g;
   await og(g.slug, {
     background: g.thumb ? path.join(IMAGES_DIR, g.thumb) : null,
@@ -316,8 +319,10 @@ for (const v of views) {
 
 // ---------------------------------------------------------------- home
 
+const allArticles = [...guides, ...posts.map(p => ({ ...p, series: p.series ?? 'Blog' }))];
+if (CODES) {
 await og('default', { background: null, title: 'Working Roblox codes, checked every few hours', kicker: 'CODES', sub: `${plural(views.length, 'game')} · updated all day` }, 'og/default.jpg');
-const homeLastmod = views[0]?.g.lastChanged ?? new Date().toISOString();
+var homeLastmod = views[0]?.g.lastChanged ?? new Date().toISOString();
 write('index.html', layout({
   site, assets, path: '/', modified: homeLastmod,
   title: `Roblox Codes (${monthYear(new Date().toISOString())}), Guides & News - ${site.siteName}`,
@@ -335,11 +340,27 @@ write('index.html', layout({
   nav: 'games',
   body: homeBody({ site, views, guides, posts, lastCheck: lastCheck || new Date().toISOString(), totalCodes }),
 }));
+} else {
+  await og('default', { background: null, title: 'Roblox guides from a player since 2015', kicker: 'GUIDES', sub: `${plural(allArticles.length, 'guide')} · by ${AUTHOR.name}` }, 'og/default.jpg');
+  var homeLastmod = new Date(allArticles.map(g => g.updated).sort().pop()).toISOString();
+  write('index.html', layout({
+    site, assets, path: '/', modified: homeLastmod,
+    title: `Roblox Guides, Studio Tutorials and Devlogs - ${site.siteName}`,
+    description: clip(`Roblox game guides, Roblox Studio tutorials and devlogs by ${AUTHOR.name}, a Roblox player since ${AUTHOR.robloxSince}, written from my own playing and building.`, 155),
+    jsonld: [{
+      '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.siteName, url: site.url + '/',
+      description: site.description, publisher: ORG,
+    }],
+    ads: true,
+    nav: 'home',
+    body: guidesHomeBody({ site, articles: allArticles }),
+  }));
+}
 pages.unshift({ path: '/', lastmod: homeLastmod });
 
 // ---------------------------------------------------------------- guide and blog pages
 
-const byslug = new Map(views.map(v => [v.g.slug, v]));
+const byslug = new Map(CODES ? views.map(v => [v.g.slug, v]) : []);
 const SECTIONS = {
   guides: { name: 'Guides', kicker: 'GUIDE', list: guides },
   blog: { name: 'Blog', kicker: 'DEVLOG', list: posts },
@@ -426,13 +447,14 @@ if (guides.length || posts.length) {
 
 const STATIC_LASTMOD = '2026-09-29T00:00:00Z';
 for (const [slug, h1, title, description, html] of [
-  ['about', `About ${site.siteName}`, `About ${site.siteName}`, `How ${site.siteName} finds, checks and expires Roblox codes: official game pages read every few hours, and every new code reviewed by a person.`, about(site)],
+  ['about', `About ${site.siteName}`, `About ${site.siteName}`, `Who writes the ${site.siteName} Roblox guides, how they're written from my own playing and building, and how to report a mistake.`, about(site)],
   ['how-we-check-codes', 'How I check codes', `How I Check Roblox Codes - ${site.siteName}`, `Exactly how ${site.siteName} finds Roblox codes, approves each one by hand, and what "working" and "no longer listed" mean on this site.`, method(site)],
-  ['contact', 'Contact', `Contact - ${site.siteName}`, `Report a code that doesn't work, a missing reward, or a Roblox game you want ${site.siteName} to cover.`, contact(site)],
-  ['terms', 'Terms of Use', `Terms of Use - ${site.siteName}`, `The terms for using ${site.siteName}: codes are controlled by each game's developers, how to stay safe from scams, and trademarks.`, terms(site, site.privacyUpdated)],
-  ['disclaimer', 'Disclaimer', `Disclaimer - ${site.siteName}`, `${site.siteName} is an independent fan site: not affiliated with Roblox, codes can end at any time, how pages are written, and copyright requests.`, disclaimer(site, site.privacyUpdated)],
+  ['contact', 'Contact', `Contact - ${site.siteName}`, `Report a mistake in a guide, or ask for a Roblox guide you'd like ${site.siteName} to write.`, contact(site)],
+  ['terms', 'Terms of Use', `Terms of Use - ${site.siteName}`, `The terms for using ${site.siteName}: what the guides are, why games can change after a guide is written, staying safe, and trademarks.`, terms(site, site.privacyUpdated)],
+  ['disclaimer', 'Disclaimer', `Disclaimer - ${site.siteName}`, `${site.siteName} is an independent fan site: not affiliated with Roblox, games can change after a guide is written, and copyright requests.`, disclaimer(site, site.privacyUpdated)],
   ['privacy', 'Privacy Policy', `Privacy Policy - ${site.siteName}`, `What ${site.siteName} collects, how Google Analytics and AdSense cookies are used, and how to opt out.`, privacy(site, site.privacyUpdated)],
 ]) {
+  if (!CODES && slug === 'how-we-check-codes') continue;
   write(`${slug}/index.html`, layout({ site, assets, path: `/${slug}/`, title, description, nav: slug, body: staticBody(h1, html) }));
   pages.push({ path: `/${slug}/`, lastmod: STATIC_LASTMOD });
 }
@@ -504,14 +526,15 @@ pages.push({ path: '/tools/', lastmod: new Date(tools.map(t => t.lastmod).sort()
   write(`${p.slice(1)}index.html`, layout({
     site, assets, path: p,
     title: `${AUTHOR.name} - ${site.siteName}`,
-    description: clip(`${AUTHOR.name} runs ${site.siteName}: a Roblox player since ${AUTHOR.robloxSince} and YouTube creator who approves every code and writes the redeem guides.`, 155),
+    description: clip(CODES ? `${AUTHOR.name} runs ${site.siteName}: a Roblox player since ${AUTHOR.robloxSince} and YouTube creator who approves every code and writes the redeem guides.`
+      : `${AUTHOR.name} writes the ${site.siteName} guides: a Roblox player since ${AUTHOR.robloxSince}, YouTube creator and the developer of +1 Nose to Escape.`, 155),
     ogType: 'profile',
     jsonld: [{
       '@context': 'https://schema.org', '@type': 'ProfilePage',
       dateModified: STATIC_LASTMOD,
       mainEntity: { ...PERSON, description: `Roblox player since ${AUTHOR.robloxSince} and YouTube creator. Runs ${site.siteName}.` },
     }],
-    body: authorBody({ site, views }),
+    body: authorBody({ site, views: CODES ? views : [] }),
   }));
   pages.push({ path: p, lastmod: STATIC_LASTMOD });
 }
@@ -519,13 +542,13 @@ pages.push({ path: '/tools/', lastmod: new Date(tools.map(t => t.lastmod).sort()
 write('404.html', layout({
   site, assets, path: '/404/', noindex: true,
   title: `Page not found - ${site.siteName}`, description: 'This page does not exist.',
-  body: notFoundBody(views),
+  body: notFoundBody(CODES ? views : [], allArticles),
 }));
 
 // ---------------------------------------------------------------- crawl files
 
 // search index for the live search dropdown: games and their working codes
-{
+if (CODES) {
   const byPlaying = [...views].sort((a, b) => (b.g.stats?.playing ?? 0) - (a.g.stats?.playing ?? 0));
   write('search.json', JSON.stringify({
     games: views.map(v => ({ n: v.g.name, p: v.path, i: v.icon, c: v.live.length, g: v.g.subgenre || v.g.genre || '', al: (v.g.aliases ?? []).join(' ').toLowerCase(), pl: v.g.stats?.playing ?? 0 })),
@@ -545,5 +568,5 @@ if (site.adsense?.client) write('ads.txt', `google.com, ${site.adsense.client.re
 
 // ---------------------------------------------------------------- report
 
-console.log(`built ${pages.length} pages (${views.length} games, ${totalCodes} codes) in ${Date.now() - t0} ms`);
+console.log(`built ${pages.length} pages (${CODES ? `${views.length} games, ${totalCodes} codes` : `guides only, ${allArticles.length} articles`}) in ${Date.now() - t0} ms`);
 if (drafts.length) console.log(`${drafts.length} draft(s) not published:\n  ${drafts.join('\n  ')}`);

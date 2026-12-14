@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Where's the Codes Button? Where Roblox Games Hide the Code Box
 seoTitle: Where to Put Codes in Roblox Games (30 Games)
 short: Where to enter codes

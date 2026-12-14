@@ -94,7 +94,7 @@ Roblox came to the Meta Quest store in September 2023. On October 10, 2023, it a
 
 **RIVALS** is a first-person PvP shooter by Nosniy Games. Roblox's game data lists it as created on May 26, 2024, and the RIVALS fan wiki gives June 28, 2024 as the public release. It won Best Shooter at the Roblox Innovation Awards in 2025, and again in 2026.
 
-Lately I've been making RIVALS videos. If you play it too, the current [RIVALS codes](/rivals-codes/) have their own page.
+Lately I've been making RIVALS videos. If you play it too, my [RIVALS guides](/articles/#game-guides) are a good place to start.
 
 ### 2025: Record crowds and the "oof" comes back
 
