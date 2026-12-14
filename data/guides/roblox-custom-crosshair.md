@@ -6,7 +6,7 @@ description: Swap the Roblox mouse cursor for your own crosshair on Windows, the
 summary: Swap Roblox's mouse cursor for your own crosshair on PC in a few minutes, the same way I do it for BedWars, and how to undo it.
 published: 2026-10-01
 updated: 2026-10-01
-series: Game guides
+series: BedWars guides
 order: 22
 image: crosshair-bedwars.webp
 imageAlt: A custom crosshair in the middle of the screen in the Roblox BedWars lobby, from my short

@@ -6,7 +6,7 @@ description: "How the reworked Fisherman and Trapper kits work in Roblox BedWars
 summary: What changed when BedWars brought back the Fisherman and Trapper in September 2026, how each kit works now, and how to get them.
 published: 2026-11-27
 updated: 2026-11-27
-series: Game guides
+series: BedWars guides
 card: bw-fisherman-old-rod-2023.webp
 order: 30
 ---

@@ -522,7 +522,7 @@ export function articlesIndexBody({ site, articles }) {
   return `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Articles</li></ol></nav>
 <header class="index-head">
 <h1>Articles</h1>
-<p class="dek">Roblox game guides, Roblox Studio tutorials, help with codes, game news and devlogs about the game I'm making.</p>
+<p class="dek">Roblox game guides for BedWars, RIVALS and more, Roblox Studio tutorials, game news and devlogs about the game I'm making.</p>
 </header>
 <div class="run-by sec">
   <img src="/img/${esc(a.image)}" alt="${esc(a.name)}" width="56" height="56">
@@ -559,7 +559,7 @@ ${games.map(v => gameRow(v)).join('\n')}
   </ul>
 </section>` : ''}
 ${more.length ? `<section class="sec" aria-labelledby="more-guides-h">
-  <h2 id="more-guides-h">More articles</h2>
+  <div class="sec-head"><h2 id="more-guides-h">${gd.series && more.every(o => o.series === gd.series) ? (/^more /i.test(gd.series) ? esc(gd.series) : /guides$/i.test(gd.series) ? `More ${esc(gd.series)}` : `More in ${esc(gd.series)}`) : 'More articles'}</h2><a class="aside" href="/articles/${gd.series ? `#${slugify(gd.series)}` : ''}">See all</a></div>
   <ul class="cards">
 ${more.map(o => articleCard(o, {})).join('\n')}
   </ul>

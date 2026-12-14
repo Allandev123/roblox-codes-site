@@ -6,7 +6,7 @@ description: Which BedWars kits are free, how the weekly rotation and level unlo
 summary: Which BedWars kits every new player gets for free, how the weekly rotation and level kits work, and what to rent or buy first with BedCoins.
 published: 2026-11-23
 updated: 2026-11-23
-series: Game guides
+series: BedWars guides
 card: bw-kits-archer-tactical-crossbow.webp
 order: 34
 ---

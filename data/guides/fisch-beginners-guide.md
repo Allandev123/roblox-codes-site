@@ -6,7 +6,7 @@ description: New to Fisch on Roblox? How casting and reeling work, which rods to
 summary: How fishing works, the first rods worth buying, the fastest ways to earn C$ and XP early, and where to go after Moosewood.
 published: 2026-09-30
 updated: 2026-09-30
-series: Game guides
+series: More game guides
 order: 20
 cover: fisch
 games: fisch

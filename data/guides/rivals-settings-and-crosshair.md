@@ -6,7 +6,7 @@ description: "Every key RIVALS setting explained: sensitivity, FOV, the crosshai
 summary: What every key RIVALS setting does, good starting values for sensitivity, FOV and the crosshair, and how to copy a setup with a share string.
 published: 2026-12-01
 updated: 2026-12-01
-series: Game guides
+series: RIVALS guides
 card: rivals-settings-crosshair-docks.webp
 order: 32
 ---

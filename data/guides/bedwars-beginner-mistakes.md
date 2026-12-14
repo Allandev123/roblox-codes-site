@@ -6,7 +6,7 @@ description: "Six BedWars beginner mistakes that lose Ranked games: weak bed def
 summary: Six common BedWars beginner mistakes, from one-layer wool beds to void deaths, explained with Season 17 shop prices and a fix for each.
 published: 2026-11-16
 updated: 2026-11-16
-series: Game guides
+series: BedWars guides
 card: bw-mistakes-obsidian-bed.webp
 order: 35
 ---

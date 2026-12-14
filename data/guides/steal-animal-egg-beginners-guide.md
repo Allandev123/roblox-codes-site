@@ -6,7 +6,7 @@ description: How to play Steal Animal Egg on Roblox: redeem the DEMONIC code for
 summary: Where the codes box is, how to steal your first egg without getting caught, hatching it, and what to spend your first cash on.
 published: 2026-09-30
 updated: 2026-09-30
-series: Game guides
+series: More game guides
 order: 21
 image: steal-animal-egg-lobby.webp
 imageAlt: The Steal Animal Egg lobby with the Shop and Index buttons on the left

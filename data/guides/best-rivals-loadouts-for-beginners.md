@@ -6,7 +6,7 @@ description: "Cheap RIVALS loadouts for new players: the four slots, which weapo
 summary: The four RIVALS loadout slots, the cheap weapons worth your first Keys, what the buffed Wildcat is good at, and which weapons suit each type of map.
 published: 2026-11-25
 updated: 2026-11-25
-series: Game guides
+series: RIVALS guides
 card: rivals-loadouts-default-loadout.webp
 order: 37
 games: rivals

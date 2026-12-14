@@ -6,7 +6,7 @@ description: Every way to get Keys in Roblox RIVALS: codes, the like and group r
 summary: Every way to earn Keys in RIVALS, from codes and the free like reward to contracts and tasks, and the cheap weapons worth unlocking first.
 published: 2026-09-30
 updated: 2026-09-30
-series: Game guides
+series: RIVALS guides
 cover: rivals
 order: 21
 games: rivals

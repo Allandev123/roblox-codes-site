@@ -6,7 +6,7 @@ description: How to play Build the Pyramid on Roblox: where the codes button is,
 summary: Where the codes button is, what the codes actually change, how carrying blocks works, which upgrades to buy first, and the gym.
 published: 2026-10-02
 updated: 2026-10-02
-series: Game guides
+series: More game guides
 order: 22
 image: build-the-pyramid-spawn.webp
 imageAlt: The Build the Pyramid spawn area with the Upgrades sign and other players

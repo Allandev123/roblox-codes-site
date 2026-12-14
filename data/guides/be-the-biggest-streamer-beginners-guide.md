@@ -6,7 +6,7 @@ description: "Does Be The Biggest Streamer have codes? Not yet. How the game wor
 summary: "Be The Biggest Streamer has no codes yet. Here's how the game works: going live, gaining viewers, unlocking new mini games, earning money and upgrading your setup."
 published: 2026-11-17
 updated: 2026-11-17
-series: Game guides
+series: More game guides
 order: 40
 image: btbs-home.webp
 imageAlt: My character next to my house in Be The Biggest Streamer, with the Shop, Index and Invite buttons and the Next House sign

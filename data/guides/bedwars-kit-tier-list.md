@@ -6,7 +6,7 @@ description: "Every BedWars kit grouped by role for Ranked Season 17, how the 5v
 summary: My BedWars kit tier list for Ranked Season 17, with every kit grouped by role, how the draft and bans work, and the reworks, buffs and nerfs since July.
 published: 2026-10-07
 updated: 2026-10-07
-series: Game guides
+series: BedWars guides
 order: 31
 draft: true
 ---

@@ -6,7 +6,7 @@ description: Can't queue Ranked in RIVALS? Level 100, verification and account a
 summary: Why Ranked might be locked for you in RIVALS, how to unlock it safely, and how ranks, ELO, placements, shields, decay and Glory work in Season 3.
 published: 2026-10-23
 updated: 2026-10-23
-series: Game guides
+series: RIVALS guides
 order: 36
 draft: true
 ---

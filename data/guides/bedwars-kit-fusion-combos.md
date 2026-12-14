@@ -6,7 +6,7 @@ description: The March 2026 nerfs hit Eldertree + Void Knight and Uma + Aery. Ho
 summary: How Kit Fusion works in BedWars, what the 2026 nerfs hit, and the two-kit combos worth knowing now, explained kit by kit.
 published: 2026-11-29
 updated: 2026-11-29
-series: Game guides
+series: BedWars guides
 card: bw-fusion-aery-great-hammer-2023.webp
 order: 38
 ---

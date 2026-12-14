@@ -6,7 +6,7 @@ description: "How BedWars Ranked works in Season 17 (ranks, RP, placements, kit 
 summary: How BedWars Ranked works in Season 17, from the level requirement and RP to season rewards, with what my own ranked videos from 2023 and 2024 show.
 published: 2026-11-18
 updated: 2026-11-18
-series: Game guides
+series: BedWars guides
 card: ranked-climb-gold-3-win.webp
 order: 33
 ---
