@@ -42,17 +42,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 67,
-    "visits": 43526994,
-    "favorites": 2841902,
+    "playing": 39,
+    "visits": 43533900,
+    "favorites": 2842199,
     "updated": "2026-11-14T18:28:21.562Z",
     "created": "2026-09-11T21:46:25.186Z",
     "maxPlayers": 7,
-    "upVotes": 49972,
-    "downVotes": 3444
+    "upVotes": 49975,
+    "downVotes": 3445
   },
   "added": "2026-09-30T13:47:12.376Z",
-  "lastChecked": "2026-12-13T07:31:04.348Z",
+  "lastChecked": "2026-12-14T00:49:10.491Z",
   "lastChanged": "2026-09-30T13:47:51.186Z",
   "checkedInGame": "2026-09-30",
   "redeemImage": "steal-animal-egg-redeem.webp",

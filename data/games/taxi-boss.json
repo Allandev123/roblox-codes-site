@@ -1,7 +1,7 @@
 {
   "slug": "taxi-boss",
   "name": "Taxi Boss",
-  "robloxName": "Taxi Boss 🚖",
+  "robloxName": "[❄️EVENT] Taxi Boss 🚖",
   "placeId": 7305309231,
   "universeId": 2851381018,
   "gameUrl": "https://www.roblox.com/games/7305309231/Taxi-Boss",
@@ -25,7 +25,7 @@
       "reward": "1,000 cash",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:23.503Z",
-      "lastSeen": "2026-12-13T07:31:04.348Z",
+      "lastSeen": "2026-12-14T00:49:10.491Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -35,7 +35,7 @@
       "reward": "1,000 cash",
       "status": "active",
       "firstSeen": "2026-09-29T16:13:23.503Z",
-      "lastSeen": "2026-12-13T07:31:04.348Z",
+      "lastSeen": "2026-12-14T00:49:10.491Z",
       "source": "description",
       "approved": true,
       "approvedAt": "2026-09-29T16:27:49.271Z"
@@ -43,17 +43,17 @@
   ],
   "expired": [],
   "stats": {
-    "playing": 4831,
-    "visits": 911555224,
-    "favorites": 1514462,
-    "updated": "2026-12-03T09:32:58.864Z",
+    "playing": 3390,
+    "visits": 912002223,
+    "favorites": 1514927,
+    "updated": "2026-12-13T12:02:48.653Z",
     "created": "2021-08-22T14:37:42.743Z",
     "maxPlayers": 18,
-    "upVotes": 687844,
-    "downVotes": 46444
+    "upVotes": 688081,
+    "downVotes": 46457
   },
   "added": "2026-09-29T16:13:23.503Z",
-  "lastChecked": "2026-12-13T07:31:04.348Z",
+  "lastChecked": "2026-12-14T00:49:10.491Z",
   "lastChanged": "2026-09-29T16:27:49.271Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

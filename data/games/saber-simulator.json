@@ -25,7 +25,7 @@
       "reward": null,
       "status": "active",
       "firstSeen": "2026-12-12T02:24:58.052Z",
-      "lastSeen": "2026-12-13T07:31:04.348Z",
+      "lastSeen": "2026-12-14T00:49:10.491Z",
       "source": "description",
       "approved": false,
       "context": "New code \"DASHINGSNOW\""
@@ -58,17 +58,17 @@
     }
   ],
   "stats": {
-    "playing": 2273,
-    "visits": 649819501,
-    "favorites": 2039087,
+    "playing": 2104,
+    "visits": 649882128,
+    "favorites": 2039154,
     "updated": "2026-12-11T18:05:35.888Z",
     "created": "2019-09-07T00:35:42.387Z",
     "maxPlayers": 20,
-    "upVotes": 571235,
+    "upVotes": 571242,
     "downVotes": 90817
   },
   "added": "2026-09-29T16:14:11.984Z",
-  "lastChecked": "2026-12-13T07:31:04.348Z",
+  "lastChecked": "2026-12-14T00:49:10.491Z",
   "lastChanged": "2026-10-24T04:31:09.217Z",
   "published": "2026-09-29T16:27:49.271Z",
   "faq": [

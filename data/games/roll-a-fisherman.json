@@ -1,7 +1,7 @@
 {
   "slug": "roll-a-fisherman",
   "name": "Roll a Fisherman",
-  "robloxName": "[🦀 BIG HAUL] Roll a Fisherman 🎣",
+  "robloxName": "[🧊 ALL HANDS] Roll a Fisherman 🎣",
   "placeId": 90920025162454,
   "universeId": 10636331438,
   "gameUrl": "https://www.roblox.com/games/90920025162454/Roll-a-Fisherman",
@@ -21,14 +21,14 @@
   "notes": "Roll a Fisherman is an idle fishing tycoon from the FISH X SPEEDI group, released on Roblox in August 2026. You roll for fishermen of different rarities, place them on your dock, and they reel in fish that you set on stands to earn cash. That cash goes into upgrades and more rolls, and your fish keep earning while you are offline.\n\nThe game uses two currencies, cash and gold, plus spins for extra rolls, and its codes hand out a mix of all three. Free spins are the most useful early on because they give more chances at better fishermen. New codes have arrived with each numbered update and new feature, and the developers list them on the game's Roblox page and in their Discord.",
   "codes": [
     {
-      "code": "BIGHAUL",
+      "code": "ALLHANDS",
       "reward": "3 spins",
       "status": "active",
-      "firstSeen": "2026-12-07T00:09:46.040Z",
-      "lastSeen": "2026-12-13T07:31:04.348Z",
+      "firstSeen": "2026-12-14T00:49:10.491Z",
+      "lastSeen": "2026-12-14T00:49:10.491Z",
       "source": "description",
       "approved": false,
-      "context": "Use code BIGHAUL for 3 spins!"
+      "context": "Use code ALLHANDS for 3 spins!"
     }
   ],
   "expired": [
@@ -98,17 +98,17 @@
     }
   ],
   "stats": {
-    "playing": 72,
-    "visits": 16872477,
-    "favorites": 448048,
-    "updated": "2026-12-12T16:09:09.04Z",
+    "playing": 69,
+    "visits": 16876185,
+    "favorites": 447986,
+    "updated": "2026-12-13T20:02:43.088Z",
     "created": "2026-08-05T14:47:20.106Z",
     "maxPlayers": 6,
-    "upVotes": 103759,
-    "downVotes": 1942
+    "upVotes": 103761,
+    "downVotes": 1944
   },
   "added": "2026-09-29T16:13:32.278Z",
-  "lastChecked": "2026-12-13T07:31:04.348Z",
+  "lastChecked": "2026-12-14T00:49:10.491Z",
   "lastChanged": "2026-11-23T21:29:10.890Z",
   "faq": [
     {

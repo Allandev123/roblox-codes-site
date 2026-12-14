@@ -1,7 +1,7 @@
 {
   "slug": "your-bizarre-adventure",
   "name": "Your Bizarre Adventure",
-  "robloxName": "🎃 [MOBILE] Your Bizarre Adventure 🎃",
+  "robloxName": "🎄 [CONSOLE] Your Bizarre Adventure 🎄",
   "placeId": 2809202155,
   "universeId": 1016936714,
   "gameUrl": "https://www.roblox.com/games/2809202155/Your-Bizarre-Adventure",
@@ -159,17 +159,17 @@
     }
   ],
   "stats": {
-    "playing": 5614,
-    "visits": 2331201227,
-    "favorites": 2076968,
-    "updated": "2026-12-01T21:32:56.758Z",
+    "playing": 5985,
+    "visits": 2332009852,
+    "favorites": 2082586,
+    "updated": "2026-12-13T18:24:59.482Z",
     "created": "2019-02-02T05:23:55.273Z",
     "maxPlayers": 20,
-    "upVotes": 1473496,
-    "downVotes": 184363
+    "upVotes": 1474089,
+    "downVotes": 184405
   },
   "added": "2026-09-29T17:52:38.291Z",
-  "lastChecked": "2026-12-13T07:31:04.348Z",
+  "lastChecked": "2026-12-14T00:49:10.491Z",
   "lastChanged": "2026-09-29T17:51:58.319Z",
   "faq": [
     {
