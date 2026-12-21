@@ -557,6 +557,14 @@ if (CODES) {
   }));
 }
 
+// search index for the header search on the guides-only site
+if (!CODES) {
+  write('articles.json', JSON.stringify({
+    articles: allArticles.map(a => ({ t: a.title, p: a.path, s: a.series || (a.section === 'blog' ? 'Blog' : 'Guide'), d: a.description, i: (a.cover && [a.cover.replace(/\.webp$/, '-480.webp')].find(c => fs.existsSync(path.join(DIST, c)))) || a.cover || '' })),
+    topics: site.articleTopics.map(t => ({ n: t.name, p: t.href })),
+  }));
+}
+
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(p => `  <url><loc>${esc(site.url + p.path)}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n')}

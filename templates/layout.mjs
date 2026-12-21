@@ -35,6 +35,33 @@ export function adSlot(site, name) {
 }
 
 
+// line icons for the Articles menu, picked by topic name
+const svg = d => `<svg class="di" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const MENU_ICONS = {
+  all: svg('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),
+  studio: svg('<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>'),
+  rivals: svg('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>'),
+  bedwars: svg('<path d="M3 18V7M21 18v-5a3 3 0 0 0-3-3h-8v8M3 14h18"/><circle cx="6.5" cy="11" r="1.5"/>'),
+  games: svg('<rect x="2" y="6" width="20" height="12" rx="4"/><path d="M7 10v4M5 12h4M15 11h.01M18 13h.01"/>'),
+  news: svg('<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>'),
+  channel: svg('<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>'),
+  devlog: svg('<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'),
+  book: svg('<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>'),
+  calc: svg('<rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h.01M12 18h.01"/>'),
+  tools: svg('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>'),
+};
+const topicIcon = name => {
+  const n = name.toLowerCase();
+  if (n.includes('studio')) return MENU_ICONS.studio;
+  if (n.includes('rivals')) return MENU_ICONS.rivals;
+  if (n.includes('bedwars')) return MENU_ICONS.bedwars;
+  if (n.includes('news')) return MENU_ICONS.news;
+  if (n.includes('channel')) return MENU_ICONS.channel;
+  if (n.includes('devlog') || n.includes('blog')) return MENU_ICONS.devlog;
+  if (n.includes('game')) return MENU_ICONS.games;
+  return MENU_ICONS.book;
+};
+
 export function layout({ site, assets, title, description, path, body, jsonld = [], ogImage, ogType = 'website', noindex = false, preload = [], ads = false, nav = '', modified }) {
   // publish / last-change dates, from the page's structured data when it has them
   const published = jsonld.map(o => o.datePublished).find(Boolean);
@@ -89,18 +116,18 @@ ${ads && !noindex ? adsense(site.adsense?.client) : ''}
         ${site.hasGuides || site.hasBlog ? `<details class="drop">
           <summary${['guides', 'blog', 'articles', 'tools'].includes(nav) ? ' class="on"' : ''}>Articles<svg class="caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="drop-menu">
-            <a class="drop-all" href="/articles/"${cur('articles')}>All articles</a>
-            ${(site.articleTopics ?? []).map(t => `<a href="${t.href}">${esc(t.name)} <span>${t.n}</span></a>`).join('\n            ')}
+            <a class="drop-all" href="/articles/"${cur('articles')}>${MENU_ICONS.all}<em>All articles</em></a>
+            ${(site.articleTopics ?? []).map(t => `<a href="${t.href}">${topicIcon(t.name)}<em>${esc(t.name)}</em><span>${t.n}</span></a>`).join('\n            ')}
             <p class="drop-label">Tools</p>
-            <a href="/tools/devex-calculator/">DevEx calculator</a>
-            <a href="/tools/"${cur('tools')}>All tools</a>
+            <a href="/tools/devex-calculator/">${MENU_ICONS.calc}<em>DevEx calculator</em></a>
+            <a href="/tools/"${cur('tools')}>${MENU_ICONS.tools}<em>All tools</em></a>
           </div>
         </details>` : `<a href="/tools/"${cur('tools')}>Tools</a>`}
         ${site.hasUpdates ? `<a href="/updates/"${cur('updates')}>Updates</a>` : ''}
         <a href="/about/"${cur('about')}>About</a>
         <a href="/contact/"${cur('contact')}>Contact</a>
       </div>
-      ${site.codes !== false ? `<a class="nav-search" href="/#q" aria-label="Search games and codes">${ICONS.search}</a>` : ''}<button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false">${ICONS.moon}${ICONS.sun}</button>
+      ${site.codes !== false ? `<a class="nav-search" href="/#q" aria-label="Search games and codes">${ICONS.search}</a>` : `<div class="hsearch"><a class="nav-search" href="/articles/" role="button" aria-label="Search articles" aria-expanded="false" aria-controls="hs-panel">${ICONS.search}</a><div class="hs-panel" id="hs-panel" hidden><label class="hs-field">${ICONS.search}<input id="hs-q" type="search" placeholder="Search guides, games, devlogs..." autocomplete="off" spellcheck="false" aria-label="Search articles"><kbd>Esc</kbd></label><div class="hs-pop" id="hs-pop"></div></div></div>`}<button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false">${ICONS.moon}${ICONS.sun}</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"></span>Menu</button>
     </nav>
   </div>

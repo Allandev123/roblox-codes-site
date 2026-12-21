@@ -43,6 +43,70 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && drop.open) { drop.open = false; drop.querySelector('summary').focus(); } });
   }
 
+  // ---------------------------------------------------------------- header article search
+  // a panel under the search icon: recent searches and topics when empty, matching articles while typing
+  const hs = $('.hsearch');
+  if (hs) {
+    const btn = hs.querySelector('.nav-search'), panel = $('#hs-panel'), hq = $('#hs-q'), hpop = $('#hs-pop');
+    const esc = t => t.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+    const nrm = t => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+    const CLOCK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+    const TREND = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>';
+    let data = null, loading = null, opts = [], active = -1;
+    const load = () => loading ??= fetch('/articles.json').then(r => r.json()).then(d => {
+      d.articles.forEach(a => { a.hay = nrm(a.t + ' ' + a.s + ' ' + a.d); a.tl = nrm(a.t); });
+      data = d;
+    }).catch(() => { loading = null; });
+    const recent = () => { try { return JSON.parse(localStorage.getItem('rbx:recent') || '[]'); } catch { return []; } };
+    const remember = q => { q = q.trim(); if (q.length < 2) return; try { localStorage.setItem('rbx:recent', JSON.stringify([q, ...recent().filter(x => x.toLowerCase() !== q.toLowerCase())].slice(0, 4))); } catch {} };
+    const mark = i => { opts.forEach((o, j) => o.setAttribute('aria-selected', String(j === i))); active = i; if (i >= 0) opts[i].scrollIntoView({ block: 'nearest' }); };
+    const draw = () => {
+      if (!data) { load()?.then(() => { if (!panel.hidden) draw(); }); hpop.innerHTML = ''; return; }
+      const q = nrm(hq.value);
+      if (!q) {
+        const r = recent();
+        hpop.innerHTML = (r.length ? `<p class="s-head">${CLOCK}Recent</p><div class="hs-recent">${r.map(x => `<button type="button" class="hs-r" role="option" aria-selected="false" data-q="${esc(x)}">${CLOCK}${esc(x)}</button>`).join('')}</div>` : '')
+          + `<p class="s-head">${TREND}Topics</p><div class="s-chips">${data.topics.map(t => `<a class="s-chip" role="option" aria-selected="false" href="${t.p}">${esc(t.n)}</a>`).join('')}</div>`;
+      } else {
+        const words = q.split(' ');
+        const hits = data.articles.filter(a => words.every(w => a.hay.includes(w)))
+          .sort((a, b) => (b.tl.includes(q) - a.tl.includes(q)) || (b.tl.startsWith(q) - a.tl.startsWith(q)))
+          .slice(0, 6);
+        hpop.innerHTML = hits.length
+          ? hits.map(a => `<a class="s-row" role="option" aria-selected="false" href="${a.p}">${a.i ? `<img src="${a.i}" alt="" width="56" height="40" loading="lazy">` : '<span class="hs-ph" aria-hidden="true"></span>'}<span class="s-text"><b>${esc(a.t)}</b><span>${esc(a.s)}</span></span></a>`).join('')
+          : `<p class="s-none">Nothing matches "${esc(hq.value.trim())}". Try one word, like a game name.</p>`;
+      }
+      opts = [...hpop.querySelectorAll('[role=option]')];
+      active = -1;
+    };
+    const open = on => {
+      panel.hidden = !on; btn.setAttribute('aria-expanded', String(on));
+      if (on) { load(); draw(); hq.focus(); }
+    };
+    btn.addEventListener('click', e => { e.preventDefault(); open(panel.hidden); });
+    hq.addEventListener('input', draw);
+    hpop.addEventListener('click', e => {
+      const r = e.target.closest('.hs-r');
+      if (r) { hq.value = r.dataset.q; draw(); hq.focus(); return; }
+      if (e.target.closest('a')) remember(hq.value);
+    });
+    hq.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' && opts.length) { e.preventDefault(); mark(Math.min(active + 1, opts.length - 1)); }
+      else if (e.key === 'ArrowUp' && opts.length) { e.preventDefault(); mark(Math.max(active - 1, -1)); }
+      else if (e.key === 'Enter') {
+        e.preventDefault();
+        const o = opts[active >= 0 ? active : 0];
+        if (!o) return;
+        if (o.classList.contains('hs-r')) { o.click(); return; }
+        remember(hq.value); location.href = o.href;
+      } else if (e.key === 'Escape') { e.preventDefault(); open(false); btn.focus(); }
+    });
+    document.addEventListener('pointerdown', e => { if (!panel.hidden && !e.target.closest('.hsearch')) open(false); });
+    document.addEventListener('keydown', e => {
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); open(true); }
+    });
+  }
+
   // ---------------------------------------------------------------- back to top
   // shows once you've scrolled a couple of screens down
   const toTop = $('.to-top');
